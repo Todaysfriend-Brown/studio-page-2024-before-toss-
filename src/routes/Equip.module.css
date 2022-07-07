@@ -1,0 +1,148 @@
+.container {
+	width: 1280px;
+	margin: auto;
+}
+
+.space_detail_wrap {
+	width: 100%;
+	margin: auto;
+	margin-top: 124px;
+}
+
+.space_detail {
+	width: fit-content;
+	margin: auto;
+	margin-bottom: 90px;
+	line-height: 1.7;
+}
+
+.space_detail p {
+	font-size: 24px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	text-align: center;
+}
+
+.space_detail h3 {
+	font-size: 24px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	font-weight: bold;
+	color: #F57933;
+	margin-top: 35px;
+}
+
+.pageTitle_part {
+	width: 100%;
+	margin: auto;
+	padding: 110px 0;
+	height: 490px;
+	border-top: 1px solid #707070;
+}
+
+.pageTitle_part {	
+	border-top: 0px !important;
+}
+
+div.Equip_container__lnPeW > div:nth-child(4) {
+	border-top: 0px;
+}
+
+.page_title {
+	width: 50%;
+	float: left;
+	text-align: center;
+	padding-left: 20px;
+}
+
+.page_title h2 {
+	width: 522px;
+	height: 88px;
+	border: 1px solid rgba(0,0,0,0.6);
+	border-radius: 50px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	font-size: 32px;
+	line-height: 88px;
+	font-weight: 500;
+	color: rgba(0,0,0,0.8);
+}
+
+.page_detail {
+	width: 50%;	
+	float: left;
+}
+
+.page_detail_line {
+	width: 100%;
+	float: left;
+	margin-bottom: 25px;
+}
+
+.page_detail_front {
+	width: 13%;
+	float: left;
+	text-align: left;	
+}
+
+.page_detail_front h3 {
+	font-size: 28px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	color: rgba(0,0,0,0.8);
+}
+
+.page_detail_middle {
+	width: 40%;
+	float: left;
+}
+
+.page_detail_middle p {
+	font-size: 28px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	color: rgba(0,0,0,0.8);
+}
+
+.page_detail_middle_back {
+	width: 47%;
+	float: left;
+}
+
+.page_detail_middle_back p {
+	font-size: 24px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	color: rgba(0,0,0,0.8);
+	line-height: 1.8;
+}
+
+.page_detail_back{
+	width: 75%;
+	float: left;
+	text-align: left;
+}
+
+.page_detail_back p {
+	font-size: 28px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	font-weight: 500;
+	color: rgba(0,0,0,0.8);
+}
+
+.page_detail_bottom {
+	width: 100%;
+	float: left;
+}
+
+.page_detail_bottom p {
+	font-size: 24px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	padding-left: 12%;
+}
+
+.room_space_img {
+	width: 100%;
+	margin: auto;
+	margin-bottom: 60px;
+}
+
+.equip_space_img {
+	width: 100%;
+	margin: auto;
+	margin-bottom: 350px;
+}

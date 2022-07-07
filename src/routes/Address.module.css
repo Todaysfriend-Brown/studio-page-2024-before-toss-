@@ -1,0 +1,46 @@
+.container {
+	width: 1280px;
+	margin: auto;
+}
+
+.address_title_part {
+	width: 100%;
+	margin: auto;
+	text-align: center;
+	padding: 120px 0 50px;
+}
+
+.address_title {
+	border: 2px solid rgba(0,0,0,0.8);
+	border-radius: 30px;
+	width: 240px;
+	margin: auto;
+	margin-bottom: 75px;
+}
+
+.address_title h3 {
+	font-size: 32px;
+}
+
+.address_descript p {
+	font-size: 24px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+}
+
+.address_calendar_part {
+	margin: auto;
+	text-align: center;
+}
+
+.parking_part {
+	width: 100%;
+	margin: auto;
+	text-align: center;
+	margin-top: 75px;
+	margin-bottom: 350px;
+}
+
+.parking_part p {
+	font-size: 28px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+}
