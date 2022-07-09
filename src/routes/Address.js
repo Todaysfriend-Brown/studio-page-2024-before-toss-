@@ -1,3 +1,4 @@
+import MobileNaverAPIMap from '../components/MobileNaverMapApi';
 import NavbarWhite from '../components/NavbarWhite';
 import NaverAPIMap from '../components/NaverMapApi';
 import styles from './Address.module.css';
@@ -18,7 +19,12 @@ function Address() {
 					</div>
 				</div>
 
-				<NaverAPIMap></NaverAPIMap>
+				<div className={styles.map_wrapper}>
+           <NaverAPIMap></NaverAPIMap>
+        </div>
+				<div className={styles.m_map_wrapper}>
+				<MobileNaverAPIMap></MobileNaverAPIMap>
+				</div>
 
 				<div className={styles.parking_part}>
 					<p>주차 : 건물 옆 경사면 주차장 or 건물 뒤 주차장 </p>

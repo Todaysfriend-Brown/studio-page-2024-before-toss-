@@ -90,3 +90,80 @@
 	font-family: noto-sans-cjk-kr, sans-serif;
 	color: rgba(0,0,0,0.8);
 }
+
+@media (max-width: 479px) {
+	
+	.container {
+		width: 88% !important;
+		margin: auto;
+	}
+
+	.reserve_title_part {
+		padding: 14vw 0 10vw;
+	}
+
+	
+	.reserve_title {
+		width: 33vw;
+    height: 8vw;
+    line-height: 8vw;
+    margin-bottom: 6vw;
+	}
+
+	.reserve_title h3 {
+		font-size: 4.3vw;
+	}
+
+	.reserve_descript p {
+		font-size: 3.3vw;
+	}
+
+	.reserve_calendar_part img {
+		width: 100%;
+	}
+
+	.reserve_button_part {
+		height: 41vw;
+		padding: 0;
+		margin-bottom: 40vw;
+		margin-top: 10vw;
+	}
+
+	.hall_reservation_btn {
+		width: 58vw;
+    height: 16vw;
+    border-radius: 18px;
+    padding: 4vw 5vw;
+    display: block;
+    margin: auto;
+    float: none;
+    margin-bottom: 4vw;
+	}
+
+	.hall_reservation_btn img {
+		width: 7.5vw;
+	}
+
+	.hall_reservation_btn p {
+		font-size: 5vw;
+	}
+
+	.room_reservation_btn {
+		width: 58vw;
+    height: 16vw;
+    border-radius: 18px;
+    padding: 4vw 5vw;    
+    display: block;
+    float: none;
+    margin: auto;
+	}
+
+	.room_reservation_btn img {
+		width: 7.5vw;
+	}
+
+	.room_reservation_btn p {
+		font-size: 5vw;
+	}
+
+}

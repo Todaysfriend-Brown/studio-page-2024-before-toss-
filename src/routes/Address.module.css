@@ -27,9 +27,12 @@
 	font-family: noto-sans-cjk-kr, sans-serif;
 }
 
-.address_calendar_part {
-	margin: auto;
-	text-align: center;
+.map_wrapper {
+	display: block;
+}
+
+.m_ma-_wrapper {
+	display: none;
 }
 
 .parking_part {
@@ -43,4 +46,53 @@
 .parking_part p {
 	font-size: 28px;
 	font-family: noto-sans-cjk-kr, sans-serif;
+}
+
+@media (max-width: 479px) {
+	.container {
+		width: 88% !important;
+		margin: auto;
+	}
+
+	.address_title_part {
+		padding: 14vw 0 10vw;
+	}
+
+	.address_title {
+		width: 33vw;
+    height: 8vw;
+    line-height: 8vw;
+    margin-bottom: 10vw;
+	}
+
+	.address_title h3 {
+		font-size: 4.3vw;
+	}
+
+	.address_descript p {
+		font-size: 3.7vw;
+	}
+
+	.map_wrapper {
+		display: none;
+	}
+	
+	.m_ma-_wrapper {
+		display: block;
+	}
+
+	.parking_part {
+		margin-top: 10vw;
+    margin-bottom: 43vw;
+	}
+
+	.parking_part p {
+		font-size: 3.7vw;
+	}
+
+	.parking_part p:last-child {
+		font-size: 3.3vw;
+	}
+
+
 }

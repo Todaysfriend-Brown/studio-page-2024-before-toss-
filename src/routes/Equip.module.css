@@ -146,3 +146,122 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 	margin: auto;
 	margin-bottom: 350px;
 }
+
+@media (max-width: 479px) {
+	
+	.container {
+		width: 88% !important;
+		margin: auto;
+	}
+
+	.space_detail {
+		margin-bottom: 19vw;
+		text-align: center;
+	}
+
+	.space_detail_wrap {
+		margin-bottom: 12vw;
+		border-bottom: 1px solid #707070;
+		margin-top: 12vw;
+	}
+
+	.space_detail p {
+		font-size: 3.8vw;
+	}
+
+	.space_detail h3 {
+		font-size: 3.4vw;
+		margin-top: 5vw;
+	}
+
+	.pageTitle_part {
+		padding: 5vw 0;
+		height: 86vw;
+	}
+
+	.page_title {
+		width: 100%;
+		padding-left: 0;
+		margin-bottom: 4vw;
+	}
+
+	.page_title h2 {
+		width: 70vw;
+    height: 12vw;
+    margin-bottom: 10vw;
+    margin: auto;
+    font-size: 4.2vw;
+    line-height: 12vw;
+	}
+
+	.page_detail {
+		width: 100%;
+	}
+
+	.page_detail_line {
+		margin-top: 3vw;
+		margin-bottom: 0;
+	}
+
+	.page_detail_front {
+		width: 100%;
+		text-align: center;
+	}
+
+	.page_detail_front h3 {
+		font-size: 3.5vw;
+		margin-bottom: 1vw;
+	}
+
+	.page_detail_middle {
+		width: 100%;
+		text-align: center;
+	}
+
+	.page_detail_middle p {
+		font-size: 3.5vw;
+	}
+
+	.page_detail_middle_back {
+		width: 100%;
+	}
+
+	.page_detail_middle_back p {		
+    font-size: 3vw;
+    text-align: left;
+    padding-left: 34%;
+	}
+
+	.page_detail_back {
+		width: 100%;
+	}
+
+	.page_detail_back p {
+		font-size: 3.5vw;
+		text-align: center;
+	}
+
+	.room_space_img {
+		margin-bottom: 10vw;
+	}
+
+	.room_space_img img {
+		width: 100%;
+	}
+
+	.page_detail_bottom p {
+		font-size: 3vw;
+    padding-left: 0;
+    text-align: center;
+    line-height: 2.5;
+	}
+
+	.equip_space_img {
+		margin-bottom: 45vw;
+	}
+
+	.equip_space_img img {
+		width: 100%;
+	}
+
+}
