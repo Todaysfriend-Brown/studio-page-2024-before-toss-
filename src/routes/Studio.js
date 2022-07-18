@@ -3,6 +3,8 @@ import styles from './Studio.module.css';
 
 function Studio() {
 
+
+
 	return (
 		<>
 			<NavbarWhite />

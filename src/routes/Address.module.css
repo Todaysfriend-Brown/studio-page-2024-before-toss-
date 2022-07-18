@@ -31,7 +31,7 @@
 	display: block;
 }
 
-.m_ma-_wrapper {
+.m_map_wrapper {
 	display: none;
 }
 
@@ -77,12 +77,15 @@
 		display: none;
 	}
 	
-	.m_ma-_wrapper {
+	.m_map_wrapper {
 		display: block;
+		width: 100%;
+		margin: auto;
+		float: left;
+		margin-bottom: 10vw;
 	}
 
 	.parking_part {
-		margin-top: 10vw;
     margin-bottom: 43vw;
 	}
 

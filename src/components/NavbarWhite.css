@@ -109,7 +109,7 @@
 }
 
 .m-nav-menu {
-	display: none;
+	width: 0px;
 }
 
 .menu-icon-white {
@@ -139,22 +139,26 @@
 	.m-nav-menu {
 		display: flex;
 		flex-direction: column;
-		width: 100%;
-		height: 190vh;
-		padding-top: 80vw;
+		width: 0px;		
 		position: absolute;
 		right: -100%;
-		opacity: 1;
+		opacity: 0;
 		transition: all 0.5s ease;
 		justify-content: center !important;
 	}
 
 	.m-nav-menu.active {
+		/* display: block; */
+		/* display: flex;
+		flex-direction: column; */
+		padding-top: 80vw;
+		height: 190vh;
 		background: rgba(0,0,0,0.6);
 		right: 0;
 		opacity: 1;
 		transition: all 0.5s ease;
 		z-index: 1;
+		width: 100%;
 	}
 
 	.white-space {
@@ -179,6 +183,7 @@
 		font-size: 5vw;
 		font-weight: 700;
 		color: black;
+		margin-bottom: 2vw;
 	}
 
 	.m-nav-links:hover {		
@@ -245,51 +250,7 @@
 		display: block;
 	}
 
-	/* .nav-links-mobile {
-		display: block;
-		text-align: center;
-		margin: 2rem auto;
-		border-radius: 4px;
-		width: 80%;
-		text-decoration: none;
-		font-size: 1.5rem;
-		background-color: transparent;
-		color: #fff;
-		padding: 14px 20px;
-		border: 1px solid #fff;
-		transition: all 0.3s ease-out;
-	}
-
-	.nav-links-mobile:hover {
-		background: #fff;
-		color: #F57933;
-		transition: 250ms;
-	} */
-
-	/* .m-nav-item > .m-nav-re {
-		position: unset !important;
-		text-align: right;
-		width: unset;
-		top: unset;
-		left: unset;
-		background: unset;
-		box-shadow: none;
-		margin-right: 6vw;
-		padding-left: 0;
-		padding-bottom: 0;
-	} */
-
 }
-
-/* .bar {
-	display: block;
-	width: 25px;
-	height: 3px;
-	margin: 5px auto;
-	-webkit-transition: all 0.3s ease-in-out;
-	transition: all 0.3s ease-in-out;
-	background-color: #101010; 
-}*/
 
 @media (max-width: 479px) {
 
@@ -303,22 +264,6 @@
     top: auto;
     left: 6%;
 	}
-
-	/* .nav-menu {
-		display: none;
-	} */
-		
-	/* .m-nav-menu {
-		position: unset !important;
-    text-align: right;
-    width: unset;
-    top: unset;
-    left: unset;
-    background: unset;
-    box-shadow: none;
-    margin-right: 6vw;
-		padding-left: 0;
-		padding-bottom: 0;
-	} */
+	
 
  }

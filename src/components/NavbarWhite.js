@@ -32,7 +32,7 @@ function NavbarWhite() {
                         <NavLink to='/studio' className='nav-links-white' activeClassName='is-active'>STUDIO</NavLink>
                         <ul className="nav-re-white">
 							<li className="nav-re-item-white">
-								<NavLink to='/studio/total' activeClassName='is-active'>전체대관</NavLink>
+								<NavLink to='/studio' activeClassName='is-active'>전체대관</NavLink>
 							</li>						
 							<li className="nav-re-item-white">
 								<NavLink to='/studio/studioroom' activeClassName='is-active'>스튜디오룸</NavLink>

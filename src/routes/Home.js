@@ -4,10 +4,8 @@ import './slick.css';
 import './slick-theme.css';
 import NaverAPIMap from '../components/NaverMapApi';
 import { FaChevronRight } from "react-icons/fa";
-import Navbar from '../components/Navbar';
 import MobileNaverAPIMap from '../components/MobileNaverMapApi';
-
-
+import Navbar from '../components/Navbar';
 
 function Home() {
  
@@ -18,7 +16,7 @@ function Home() {
     slidesToShow: 1, 
     slidesToScroll: 1,
     arrows: false,
-    // autoplay: true
+    autoplay: true
   };
 
   const equip_slide = {
@@ -48,7 +46,7 @@ function Home() {
   return (
 
     <>
-      <Navbar />      
+      <Navbar />
       <div className={styles.main_image_part}>
         <Slider {...settings}>
           <div className={styles.main_image}></div>
@@ -77,7 +75,7 @@ function Home() {
                   <h4 className={styles.space_zone}>화이트 배경의 곡선 계단 ZONE</h4>
                 </div>
                 <div className={styles.space_image_01}></div>                
-                <a href='/'>
+                <a href='/studio' >
                     자세히 보기
                 </a>
               </div>
@@ -88,7 +86,7 @@ function Home() {
                 </div>
                 <div className={styles.space_image_02}></div>
               
-                <a href='/'>
+                <a href='/studio'>
                   자세히 보기
                 </a>                
               </div>
@@ -98,7 +96,7 @@ function Home() {
                   <h4 className={styles.space_zone}>모던 센추리 느낌의 모듈 가구 ZONE</h4>
                 </div>
                 <div className={styles.space_image_03}></div>
-                <a href='/'>
+                <a href='/studio'>
                   자세히 보기
                 </a>
               </div>
@@ -109,7 +107,7 @@ function Home() {
                 </div>
                 <div className={styles.space_image_04}></div>
                   
-                <a href='/'>
+                <a href='/studio/studioroom'>
                   자세히 보기
                 </a>                
               </div>
@@ -121,13 +119,13 @@ function Home() {
       <div className={styles.main_reservation_part}>
         <div className={styles.container}>
           <div className={styles.button_wrapper}>
-            <a href="/" className={styles.reservation_button}>
+            <a href="/reservation" className={styles.reservation_button}>
               <div className={styles.button_icon}>
                 <img src="img/naver-icon.png" alt="naver-icon" />
               </div>
               <h3>스케쥴 확인하기</h3>            
             </a>
-            <a href='/' className={styles.reservation_button}>
+            <a href="https://booking.naver.com/booking/10/bizes/317191/items/3321741" target="_blank" rel='noopener noreferrer' className={styles.reservation_button}>
               <div className={styles.button_icon}>
                 <img src="img/naver-icon.png" alt="naver-icon" />
               </div>
@@ -250,7 +248,7 @@ function Home() {
           </Slider>
         </div>
 
-        <a href="/" className={styles.equip_detail_btn}>
+        <a href="/equipment" className={styles.equip_detail_btn}>
           <p>자세히 보기 <FaChevronRight /></p>
         </a>
 

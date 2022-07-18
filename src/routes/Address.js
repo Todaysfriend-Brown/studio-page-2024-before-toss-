@@ -23,7 +23,7 @@ function Address() {
            <NaverAPIMap></NaverAPIMap>
         </div>
 				<div className={styles.m_map_wrapper}>
-				<MobileNaverAPIMap></MobileNaverAPIMap>
+					 <MobileNaverAPIMap></MobileNaverAPIMap>
 				</div>
 
 				<div className={styles.parking_part}>
