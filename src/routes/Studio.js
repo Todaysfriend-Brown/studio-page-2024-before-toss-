@@ -1,9 +1,11 @@
 import NavbarWhite from '../components/NavbarWhite';
 import styles from './Studio.module.css';
+import { useRef } from 'react';
 
 function Studio() {
 
-
+	// eslint-disable-next-line no-mixed-operators
+	const concept01 = useRef(null);
 
 	return (
 		<>
@@ -20,6 +22,7 @@ function Studio() {
               </div>
               <div className={styles.page_detail_back}>
                 <p>3명 (추가인원 1인 5,000원)</p>
+								<p>※ 8명 초과 시 8명 비용만 결제하시면 됩니다</p>
               </div>
             </div> 
             <div className={styles.page_detail_line}>
@@ -42,8 +45,8 @@ function Studio() {
 					</div>
 				</div>
 				<div className={styles.space_detail_wrap}>
-					<div className={styles.space_name}>
-						<div className={styles.space_mark}>컨셉01</div>
+					<div className={styles.space_name} >
+						<div className={styles.space_mark} ref={concept01}>컨셉01</div>
 						<div className={styles.space_title}>화이트 배경의 곡선 계단 ZONE</div>
 					</div>
 					<div className={styles.space_detail}>
@@ -74,6 +77,7 @@ function Studio() {
 						<img src='img/sofa-space-01.png' alt='sofa-space-01'></img>
 						<img src='img/sofa-space-02.png' alt='sofa-space-02'></img>
 						<img src='img/sofa-space-03.png' alt='sofa-space-03'></img>
+						<img src='img/sofa-space-04.png' alt='sofa-space-04'></img>
 					</div>
 
 					<div className={styles.space_name}>

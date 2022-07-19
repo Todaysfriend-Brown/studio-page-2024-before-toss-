@@ -37,7 +37,7 @@
 	height: 190px;
 	margin: auto;
 	padding: 80px 190px 0;
-	margin-bottom: 350px;
+	margin-bottom: 120px;
 }
 
 .hall_reservation_btn {
@@ -91,6 +91,20 @@
 	color: rgba(0,0,0,0.8);
 }
 
+.reserve_detail_part {
+	width: 100%;
+	margin: auto;
+	text-align: center;
+	margin-bottom: 250px;
+}
+
+.reserve_detail_part p {
+	font-size: 24px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	margin-bottom: 30px;
+}
+
+
 @media (max-width: 479px) {
 	
 	.container {
@@ -125,7 +139,7 @@
 	.reserve_button_part {
 		height: 41vw;
 		padding: 0;
-		margin-bottom: 40vw;
+		margin-bottom: 10vw;
 		margin-top: 10vw;
 	}
 
@@ -164,6 +178,19 @@
 
 	.room_reservation_btn p {
 		font-size: 5vw;
+	}
+
+	.reserve_detail_part {		
+		margin-bottom: 30vw;
+	}
+	
+	.reserve_detail_part p {
+		font-size: 3.3vw;		
+		margin-bottom: 4vw;
+	}
+
+	.line_change {
+		display: inline-block;
 	}
 
 }

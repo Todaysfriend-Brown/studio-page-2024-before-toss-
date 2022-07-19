@@ -91,10 +91,15 @@
 
 	.parking_part p {
 		font-size: 3.7vw;
+		margin-bottom: 1vw;
 	}
 
 	.parking_part p:last-child {
 		font-size: 3.3vw;
+	}
+
+	.parking_part .line_change {
+		display: inline-block;
 	}
 
 

@@ -14,7 +14,7 @@ function Address() {
 						<h3>ADDRESS</h3>						
 					</div>
 					<div className={styles.address_descript}>
-						<p>서울시 관악구 낙성대역4길 3 (4층)</p>
+						<p>서울시 관악구 낙성대역4길 3, 4층</p>
 						<p><b>(낙성대역 4번 출구 도보 5분)</b></p>
 					</div>
 				</div>
@@ -27,8 +27,8 @@ function Address() {
 				</div>
 
 				<div className={styles.parking_part}>
-					<p>주차 : 건물 옆 경사면 주차장 or 건물 뒤 주차장 </p>
-					<p>(최대 2대 가능. 주차 2대 이상일 경우 요청사항에 남겨주세요)</p>
+					<p>주차 : 건물 옆 경사면 주차장 or 건물 뒤 주차장 (최대 2대) </p>
+					<p>주차 2대가 넘을 경우 추가차량은 <span className={styles.line_change}>도보 5분 거리 낙성대 제2공영주차장을 이용해주세요</span> </p>
 				
 				</div>
 							
