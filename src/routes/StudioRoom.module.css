@@ -157,6 +157,10 @@
 	color: rgba(0,0,0,0.8);
 }
 
+.room_room_btn {
+	margin: auto;
+}
+
 @media (max-width: 479px) {
 	
 	.container {

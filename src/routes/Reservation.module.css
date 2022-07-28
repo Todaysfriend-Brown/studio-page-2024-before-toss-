@@ -66,6 +66,10 @@
 	color: rgba(0,0,0,0.8);
 }
 
+.reserve_total_btn {
+	float: left;
+}
+
 .room_reservation_btn {
 	float: left;
 	width: 438px;
@@ -89,6 +93,10 @@
 	text-align: center;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	color: rgba(0,0,0,0.8);
+}
+
+.reserve_room_btn {
+	float: left;
 }
 
 .reserve_detail_part {

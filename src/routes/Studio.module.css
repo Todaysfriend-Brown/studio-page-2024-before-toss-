@@ -155,6 +155,10 @@
 	color: rgba(0,0,0,0.8);
 }
 
+.total_total_btn {
+	margin: auto;
+}
+
 
 
 @media (max-width: 479px) {

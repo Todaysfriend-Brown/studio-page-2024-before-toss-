@@ -29,13 +29,13 @@ function NavbarWhite() {
                 </Link>
                 <ul className="nav-menu-white">
                     <li className='nav-item-white'>
-                        <NavLink to='/studio' className='nav-links-white' activeClassName='is-active'>STUDIO</NavLink>
+                        <div to="" className='nav-links-white'>STUDIO</div>
                         <ul className="nav-re-white">
 							<li className="nav-re-item-white">
 								<NavLink to='/studio' activeClassName='is-active'>전체대관</NavLink>
 							</li>						
 							<li className="nav-re-item-white">
-								<NavLink to='/studio/studioroom' activeClassName='is-active'>스튜디오룸</NavLink>
+								<NavLink to='/studioroom' activeClassName='is-active'>스튜디오룸</NavLink>
 							</li>						
                         </ul>
                     </li>
@@ -65,7 +65,7 @@ function NavbarWhite() {
                                     <NavLink to='/studio' activeClassName='active' onClick = {closeMobileMenu}>전체대관</NavLink>
                                 </li>						
                                 <li className="m-nav-re-item">
-                                    <NavLink to='/studio/studioroom' activeClassName='active' onClick = {closeMobileMenu}>스튜디오룸</NavLink>
+                                    <NavLink to='/studioroom' activeClassName='active' onClick = {closeMobileMenu}>스튜디오룸</NavLink>
                                 </li>						
                             </ul>
                         </li>

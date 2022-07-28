@@ -183,19 +183,23 @@
 	color: rgba(0,0,0,0.6);
 }
 
+.detail_btn_concept1,
+.detail_btn_concept2,
+.detail_btn_concept3,
+.detail_btn_concept4 {
+	margin: auto;
+}
+
 .main_reservation_part {
 	width: 100%;
 	margin: auto;
 	height: 1200px;
 	background-color: rgba(0,0,0,0.05);
-	padding: 120px 170px;
+	padding: 120px 0;
 }
 
 .button_wrapper {
-	width: 100%;
-	margin: auto;
-	text-align: center;
-	float: left;
+	text-align: center;	
 }
 
 .reservation_button {
@@ -206,7 +210,7 @@
 	border: 2px solid rgba(0,0,0,0.6);
 	border-radius: 27px;
 	background-color: white;
-	padding: 1vw 2vw;
+	padding: 25px 2vw;
 	margin-left: 12px;
 	margin-right: 12px;
 	box-shadow: 0 5px 10px rgb(0 0 0 / 16%);
@@ -221,9 +225,17 @@
 	font-weight: 500;
 	margin-top: 0;
 	margin-bottom: 0;
-	line-height: 1.5;
+	/* line-height: 1.5; */
 	font-family: noto-sans-cjk-kr, sans-serif;
 	color: rgba(0,0,0,0.8);
+}
+
+.schedule_button {
+	margin-top: 0;
+}
+
+.naver_total_btn {
+	margin: auto;
 }
 
 .address_wrapper {
@@ -356,6 +368,158 @@
 
 .equip_detail_btn > p > svg {
 	font-size: 20px;
+}
+
+@media (max-width: 1200px) {
+	.container {
+		width: 88% !important;
+	}
+
+	.space_wrapper {
+		height: 88vw;
+		margin-bottom: 14vw;
+	}
+
+	.space_part_title h2 {
+		font-size: 3vw;
+	}
+
+	.space_mark {
+		font-size: 2.2vw;
+    width: 12vw;
+    height: 4vw;
+    margin-bottom: 3vw;
+    line-height: 4vw;
+	}
+
+	.space_image_part {
+		width: 44vw;
+		height: 44vw;
+	}
+
+	.space_image_wrap {
+		width: 44vw;
+		height: 44vw;	
+	}
+
+	.space_concept {
+		font-size: 2vw;
+	}
+
+	.space_zone {
+		font-size: 2vw;
+	}
+	
+	.space_image_part a {
+		width: 15vw;
+		height: 4vw;
+		font-size: 1.8vw;
+		line-height: 4vw;
+	}
+
+	.reservation_button {
+		width: 32vw;
+		height: 8vw;
+		padding: 25px 3vw;
+		margin-left: 1vw;
+		margin-right: 2vw;
+	}		
+
+	.button_icon img {
+		width: 75%;
+	}
+
+	.reservation_button h3 {
+		font-size: 2.4vw;
+	}
+
+	.address_wrapper {
+		padding: 5vw 9vw;
+	}
+
+	.address_front h2 {
+		font-size: 2.6vw;
+	}
+
+	.address_back p {
+		font-size: 2.6vw;
+	}
+
+	.map_wrapper {
+		padding: 0 10vw;
+	}
+
+	.main_equip_part {
+		padding: 10vw 0 23vw;
+	}
+
+	.equip_mark {
+		font-size: 2.2vw;
+    width: 17vw;
+    height: 4vw;
+    margin-bottom: 3vw;
+    line-height: 4vw;
+	}
+
+	.equip_subtitle {
+		font-size: 1.8vw;
+		margin-bottom: 2vw;
+	}
+
+	.option_img_wrap {
+		margin-bottom: 5vw;
+	}
+
+	.equip_detail_btn {
+		width: 16vw;
+    height: 4vw;
+    margin-bottom: 3vw;
+    line-height: 4vw;
+	}
+
+	.equip_detail_btn p {
+		font-size: 1.8vw;
+		line-height: 3.7vw;
+	}
+
+	.equip_detail_btn > p > svg {
+		font-size: 1.3vw;
+	}
+
+}
+
+@media (max-width: 960px) {
+
+	.main_image,
+	.main_image_02,
+	.main_image_03,
+	.main_image_04,
+	.main_image_05 {
+		height: 80vh;
+	}
+	
+	.space_part_title {
+		margin-bottom: 7vw;
+	}
+
+	.main_reservation_part {
+		height: 120vw;
+		padding: 15vw 0 0;
+	}
+
+	.reservation_button {
+		width: 31vw;
+    height: 8vw;
+    padding: 2vw 2vw;
+    margin-left: 1vw;
+    margin-right: 2vw;
+    border-radius: 20px;
+	}
+
+	.button_icon img {
+		width: 59%;
+	}
+
 }
 
 @media (max-width: 479px) {

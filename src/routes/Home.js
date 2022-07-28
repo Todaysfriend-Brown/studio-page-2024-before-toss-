@@ -6,6 +6,8 @@ import NaverAPIMap from '../components/NaverMapApi';
 import { FaChevronRight } from "react-icons/fa";
 import MobileNaverAPIMap from '../components/MobileNaverMapApi';
 import Navbar from '../components/Navbar';
+import { HashLink } from 'react-router-hash-link';
+import clsx from 'clsx';
 
 function Home() {
  
@@ -16,7 +18,8 @@ function Home() {
     slidesToShow: 1, 
     slidesToScroll: 1,
     arrows: false,
-    autoplay: true
+    autoplay: true,
+    autoplaySpeed: 2000
   };
 
   const equip_slide = {
@@ -73,43 +76,43 @@ function Home() {
                 <div className={styles.space_image_wrap}>
                   <h3 className={styles.space_concept}>concept 01</h3>
                   <h4 className={styles.space_zone}>화이트 배경의 곡선 계단 ZONE</h4>
+                  <HashLink smooth to='/studio#concept1' className={styles.detail_btn_concept1}>                
+                      자세히 보기
+                  </HashLink>
                 </div>
                 <div className={styles.space_image_01}></div>                
-                <a href='/studio' >
-                    자세히 보기
-                </a>
+                
               </div>
               <div className={styles.space_image_part}>
                 <div className={styles.space_image_wrap}>
                     <h3 className={styles.space_concept}>concept 02</h3>
                     <h4 className={styles.space_zone}>크림 소파와 원목 베이스 ZONE</h4>
+                    <HashLink smooth to='/studio#sofa' className={styles.detail_btn_concept2}>
+                      자세히 보기
+                    </HashLink>
                 </div>
-                <div className={styles.space_image_02}></div>
-              
-                <a href='/studio'>
-                  자세히 보기
-                </a>                
+                <div className={styles.space_image_02}></div>          
+                
               </div>
               <div className={styles.space_image_part}>
                 <div className={styles.space_image_wrap}>
                   <h3 className={styles.space_concept}>concept 03</h3>
                   <h4 className={styles.space_zone}>모던 센추리 느낌의 모듈 가구 ZONE</h4>
+                  <HashLink smooth to='/studio#mordern' className={styles.detail_btn_concept3}>
+                      자세히 보기
+                  </HashLink>
                 </div>
-                <div className={styles.space_image_03}></div>
-                <a href='/studio'>
-                  자세히 보기
-                </a>
+                <div className={styles.space_image_03}></div>                
               </div>
               <div className={styles.space_image_part}>
                 <div className={styles.space_image_wrap}>
                   <h3 className={styles.space_concept}>concept 04</h3>
                   <h4 className={styles.space_zone}>스튜디오룸 ZONE</h4>
+                  <a href='/studioroom' className={styles.detail_btn_concept4}>
+                      자세히 보기
+                  </a>    
                 </div>
-                <div className={styles.space_image_04}></div>
-                  
-                <a href='/studio/studioroom'>
-                  자세히 보기
-                </a>                
+                <div className={styles.space_image_04}></div>                                      
               </div>
             </div>
 
@@ -119,13 +122,13 @@ function Home() {
       <div className={styles.main_reservation_part}>
         <div className={styles.container}>
           <div className={styles.button_wrapper}>
-            <a href="/reservation" className={styles.reservation_button}>
+            <a href="/reservation" className={clsx(styles.reservation_button, styles.schedule_button)}>
               <div className={styles.button_icon}>
                 <img src="img/naver-icon.png" alt="naver-icon" />
               </div>
               <h3>스케쥴 확인하기</h3>            
             </a>
-            <a href="https://booking.naver.com/booking/10/bizes/317191/items/3321741" target="_blank" rel='noopener noreferrer' className={styles.reservation_button}>
+            <a href="https://booking.naver.com/booking/10/bizes/317191/items/3321741" target="_blank" rel='noopener noreferrer' className={`${styles.reservation_button} ${styles.naver_total_btn}`}>
               <div className={styles.button_icon}>
                 <img src="img/naver-icon.png" alt="naver-icon" />
               </div>

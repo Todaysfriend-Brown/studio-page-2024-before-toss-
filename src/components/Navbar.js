@@ -35,7 +35,7 @@ function Navbar() {
                                 <NavLink to='/studio' activeClassName='active' onClick = {closeMobileMenu}>전체대관</NavLink>
                             </li>						
                             <li className="nav-re-item">
-                                <NavLink to='/studio/studioroom' activeClassName='active' onClick = {closeMobileMenu}>스튜디오룸</NavLink>
+                                <NavLink to='/studioroom' activeClassName='active' onClick = {closeMobileMenu}>스튜디오룸</NavLink>
                             </li>						
                         </ul>
                     </li>
@@ -65,7 +65,7 @@ function Navbar() {
                                     <NavLink to='/studio' activeClassName='active' onClick = {closeMobileMenu}>전체대관</NavLink>
                                 </li>						
                                 <li className="m-nav-re-item">
-                                    <NavLink to='/studio/studioroom' activeClassName='active' onClick = {closeMobileMenu}>스튜디오룸</NavLink>
+                                    <NavLink to='/studioroom' activeClassName='active' onClick = {closeMobileMenu}>스튜디오룸</NavLink>
                                 </li>						
                             </ul>
                         </li>
@@ -85,13 +85,16 @@ function Navbar() {
                             </NavLink>
                         </li>
                     </div>
+
+                    {/* <div className='x-icon' onClick={handleClick}>
+                        <i className = {'fas fa-times'}></i>
+                    </div>     */}
+
                 </ul>
 
-               
-
                 <div className='menu-icon' onClick={handleClick}>
-                    <i className = {click ? 'fas fa-times' : 'fa fa-light fa-bars' } />
-                </div>
+                    <i className = { click ? 'fas fa-times' : 'fa fa-light fa-bars'}></i>
+                </div>                
 
             </div>
         </nav>
