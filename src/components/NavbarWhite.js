@@ -32,25 +32,25 @@ function NavbarWhite() {
                         <div to="" className='nav-links-white'>STUDIO</div>
                         <ul className="nav-re-white">
 							<li className="nav-re-item-white">
-								<NavLink to='/studio' activeClassName='is-active'>전체대관</NavLink>
+								<NavLink to='/studio' activeclassname='is-active'>전체대관</NavLink>
 							</li>						
 							<li className="nav-re-item-white">
-								<NavLink to='/studioroom' activeClassName='is-active'>스튜디오룸</NavLink>
+								<NavLink to='/studioroom' activeclassname='is-active'>스튜디오룸</NavLink>
 							</li>						
                         </ul>
                     </li>
                     <li className='nav-item-white'>
-                        <NavLink to='/equipment' className='nav-links-white' activeClassName='is-active'>
+                        <NavLink to='/equipment' className='nav-links-white' activeclassname='is-active'>
                             EQUIPMENT
                         </NavLink>
                     </li>
                     <li className='nav-item-white'>
-                        <NavLink to='/reservation' className='nav-links-white' activeClassName='is-active'>
+                        <NavLink to='/reservation' className='nav-links-white' activeclassname='is-active'>
                             RESERVATION
                         </NavLink>
                     </li>
                     <li className='nav-item-white'>
-                        <NavLink to='/address' className='nav-links-white' activeClassName='is-active'>
+                        <NavLink to='/address' className='nav-links-white' activeclassname='is-active'>
                             ADDRESS
                         </NavLink>
                     </li>
@@ -59,28 +59,28 @@ function NavbarWhite() {
                 <ul className={click ? 'm-nav-menu active' : 'm-nav-menu'}>
                     <div className='white-space'>
                         <li className='m-nav-item'>
-                            <div className='m-nav-links'  activeClassName='is-active' onClick={handleOpen}>STUDIO</div>
+                            <div className='m-nav-links'  activeclassname='is-active' onClick={handleOpen}>STUDIO</div>
                             <ul className={open ? 'm-nav-re active' : 'm-nav-re' }>
                                 <li className="m-nav-re-item">
-                                    <NavLink to='/studio' activeClassName='active' onClick = {closeMobileMenu}>전체대관</NavLink>
+                                    <NavLink to='/studio' activeclassname='active' onClick = {closeMobileMenu}>전체대관</NavLink>
                                 </li>						
                                 <li className="m-nav-re-item">
-                                    <NavLink to='/studioroom' activeClassName='active' onClick = {closeMobileMenu}>스튜디오룸</NavLink>
+                                    <NavLink to='/studioroom' activeclassname='active' onClick = {closeMobileMenu}>스튜디오룸</NavLink>
                                 </li>						
                             </ul>
                         </li>
                         <li className='m-nav-item'>
-                            <NavLink to='/equipment' className='m-nav-links' activeClassName='is-active' onClick = {closeMobileMenu}>
+                            <NavLink to='/equipment' className='m-nav-links' activeclassname='is-active' onClick = {closeMobileMenu}>
                                 EQUIPMENT
                             </NavLink>
                         </li>
                         <li className='m-nav-item'>
-                            <NavLink to='/reservation' className='m-nav-links' activeClassName='is-active'>
+                            <NavLink to='/reservation' className='m-nav-links' activeclassname='is-active'>
                                 RESERVATION
                             </NavLink>
                         </li>
                         <li className='m-nav-item'>
-                            <NavLink to='/address' className='m-nav-links' activeClassName='is-active'>
+                            <NavLink to='/address' className='m-nav-links' activeclassname='is-active'>
                                 ADDRESS
                             </NavLink>
                         </li>

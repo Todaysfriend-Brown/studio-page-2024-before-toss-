@@ -1,12 +1,15 @@
 import NavbarWhite from '../components/NavbarWhite';
 import styles from './Reservation.module.css';
 import clsx from 'clsx';
+import Calendar from '../components/Calendar';
 
 function Reservation() {
 
+	
+
 	return (
 		<>
-			<NavbarWhite />
+			<NavbarWhite />			
 			<div className={styles.container}>
 				<div className={styles.reserve_title_part}>
 					<div className={styles.reserve_title}>
@@ -17,20 +20,20 @@ function Reservation() {
 					</div>
 				</div>
 
-				<div className={styles.reserve_calendar_part}>
-					<img src="img/reservation_image.jpg" alt='reservation-img'/>
+				<div className={styles.reserve_calendar_part}>			
+					<Calendar />							
 				</div>
 
 				<div className={styles.reserve_button_part}>
-					<a href="https://booking.naver.com/booking/10/bizes/317191/items/3321741" target="_blank" rel="noopener noreferrer" className={clsx(styles.hall_reservation_btn, styles.reserve_total_btn)}>
+					<a href="https://booking.naver.com/booking/10/bizes/317191" target="_blank" rel="noopener noreferrer" className={clsx(styles.hall_reservation_btn, styles.reserve_total_btn)}>
 						<img src="img/naver-icon.png" alt='naver-icon' />
-						<p>전체대관 예약</p>
+						<p>예약하기</p>
 					</a>
 
-					<a href="https://booking.naver.com/booking/10/bizes/317191/items/4193204" target="_blank" rel="noopener noreferrer" className={clsx(styles.room_reservation_btn, styles.reserve_room_btn)}>
+					{/* <a href="https://booking.naver.com/booking/10/bizes/317191/items/4193204" target="_blank" rel="noopener noreferrer" className={clsx(styles.room_reservation_btn, styles.reserve_room_btn)}>
 						<img src="img/naver-icon.png" alt='naver-icon' />
 						<p>스튜디오룸 예약</p>
-					</a>
+					</a> */}
 				</div>
 
 				<div className={styles.reserve_detail_part}>

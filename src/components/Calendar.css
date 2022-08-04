@@ -1,0 +1,19 @@
+@import '../../node_modules/@fullcalendar/daygrid/main.css';
+@import '../../node_modules/@fullcalendar/common/main.css';
+
+
+@media (max-width: 479px) {
+
+	.fc-daygrid-event {
+		white-space: unset !important;
+	}
+
+	.fc-h-event .fc-event-title {
+		font-size: 1px !important;
+	}
+
+	.fc .fc-button {
+		font-size: 0.7em !important;
+	}
+
+}

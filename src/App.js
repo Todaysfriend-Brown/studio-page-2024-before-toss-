@@ -6,10 +6,12 @@ import StudioRoom from "./routes/StudioRoom";
 import Equip from "./routes/Equip";
 import Reservation from "./routes/Reservation";
 import Address from "./routes/Address";
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>            
         <Route path="/" element={<Home />} ></Route>              
         <Route path="/studio" element={<Studio />} ></Route>      
@@ -17,7 +19,7 @@ function App() {
         <Route path="/equipment" element={<Equip />} ></Route>      
         <Route path="/reservation" element={<Reservation />} ></Route>   
         <Route path="/address" element={<Address />} ></Route>      
-      </Routes>
+      </Routes>      
       <Footer />
     </BrowserRouter>
   );

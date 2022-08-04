@@ -6,7 +6,7 @@
 .space_detail_wrap {
 	width: 100%;
 	margin: auto;
-	margin-top: 124px;
+	margin-top: 210px;
 }
 
 .space_detail {
@@ -162,7 +162,7 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 	.space_detail_wrap {
 		margin-bottom: 12vw;
 		border-bottom: 1px solid #707070;
-		margin-top: 12vw;
+		margin-top: 25vw;
 	}
 
 	.space_detail p {

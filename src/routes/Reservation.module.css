@@ -1,3 +1,6 @@
+@import '../../node_modules/@fullcalendar/daygrid/main.css';
+@import '../../node_modules/@fullcalendar/common/main.css';
+
 .container {
 		width: 1280px;
 		margin: auto;
@@ -7,7 +10,7 @@
 	width: 100%;
 	margin: auto;
 	text-align: center;
-	padding: 120px 0 40px;
+	padding: 210px 0 120px;
 }
 
 .reserve_title {
@@ -41,7 +44,8 @@
 }
 
 .hall_reservation_btn {
-	float: left;
+	margin: auto;
+	display: block;
 	width: 438px;
 	height: 110px;
 	border: 2px solid rgba(0,0,0,0.6);
@@ -67,7 +71,7 @@
 }
 
 .reserve_total_btn {
-	float: left;
+	margin: auto;
 }
 
 .room_reservation_btn {
@@ -121,7 +125,7 @@
 	}
 
 	.reserve_title_part {
-		padding: 14vw 0 10vw;
+		padding: 25vw 0 16vw;
 	}
 
 	
@@ -145,10 +149,10 @@
 	}
 
 	.reserve_button_part {
-		height: 41vw;
+		height: 15vw;
 		padding: 0;
 		margin-bottom: 10vw;
-		margin-top: 10vw;
+		margin-top: 15vw;
 	}
 
 	.hall_reservation_btn {

@@ -123,17 +123,17 @@ function Home() {
         <div className={styles.container}>
           <div className={styles.button_wrapper}>
             <a href="/reservation" className={clsx(styles.reservation_button, styles.schedule_button)}>
-              <div className={styles.button_icon}>
+              {/* <div className={styles.button_icon}>
                 <img src="img/naver-icon.png" alt="naver-icon" />
-              </div>
-              <h3>스케쥴 확인하기</h3>            
+              </div> */}
+              <h3>스케줄 확인하기</h3>            
             </a>
-            <a href="https://booking.naver.com/booking/10/bizes/317191/items/3321741" target="_blank" rel='noopener noreferrer' className={`${styles.reservation_button} ${styles.naver_total_btn}`}>
+            {/* <a href="https://booking.naver.com/booking/10/bizes/317191" target="_blank" rel='noopener noreferrer' className={`${styles.reservation_button} ${styles.naver_total_btn}`}>
               <div className={styles.button_icon}>
                 <img src="img/naver-icon.png" alt="naver-icon" />
               </div>
               <h3>예약하기</h3>            
-            </a>
+            </a> */}
           </div>
           <div className={styles.address_wrapper}>
             <div className={styles.address_line}>

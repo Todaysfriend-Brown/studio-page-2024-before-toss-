@@ -58,8 +58,7 @@ function StudioRoom() {
 				</div>			
 
 				<div className={styles.reserve_button_part}>
-					<a href="https://booking.naver.com/booking/10/bizes/317191/items/4193204" target="_blank" rel="noopener noreferrer" className={clsx(styles.room_reservation_btn, styles.room_room_btn)}>
-						<img src={require('../assets/naver-icon.png')} alt='naver-icon' />
+					<a href="/reservation" className={clsx(styles.room_reservation_btn, styles.room_room_btn)}>						
 						<p>예약하기</p>
 					</a>
 				</div>	

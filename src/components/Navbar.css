@@ -1,13 +1,14 @@
 .navbar {
 	background-color: rgba(0,0,0,0.4);
 	height: 90px;
-	display: flex;
+	/* display: flex;
 	justify-content: center;
-	align-items: center;
+	align-items: center; */
 	font-size: 24px;
-	position: sticky;
+	position: fixed;
 	top: 0;
 	z-index: 999;
+	width: 100%;
 }
 
 .navbar-container {
@@ -15,7 +16,7 @@
 	justify-content: center;
 	align-items: center;
 	height: 90px;
-	max-width: 1320px;
+	/* max-width: 1320px; */
 }
 
 .navbar-logo {

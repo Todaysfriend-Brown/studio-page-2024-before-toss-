@@ -121,8 +121,8 @@ function Studio() {
 				</div>
 
 				<div className={styles.reserve_button_part}>
-					<a href="https://booking.naver.com/booking/10/bizes/317191/items/3321741" target="_blank" rel="noopener noreferrer" className={clsx(styles.hall_reservation_btn, styles.total_total_btn)}>
-						<img src="img/naver-icon.png" alt='naver-icon' />
+					<a href="/reservation" className={clsx(styles.hall_reservation_btn, styles.total_total_btn)}>
+						{/* <img src="img/naver-icon.png" alt='naver-icon' /> */}
 						<p>예약하기</p>
 					</a>
 				</div>
