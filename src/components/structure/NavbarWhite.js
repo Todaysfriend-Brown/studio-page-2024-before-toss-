@@ -27,9 +27,17 @@ function NavbarWhite() {
                 <Link to='/' className='navbarwhite-logo'>
                     TRYGROUND studio                  
                 </Link>
+                <div className='navbar-sns'>
+                    <a href='https://blog.naver.com/tryground/222756745495' target="_blank" rel="noopener noreferrer"><img src='img/sns-blog-bk.png' alt='naver-blog-icon'></img></a>
+                    <a href='https://www.instagram.com/tryground.studio'  target="_blank" rel="noopener noreferrer"><img src='img/sns-insta-bk.png' alt='insta-icon'></img></a>
+                    <a href='https://www.youtube.com/channel/UCeB5QsWqR5TVNu7pA6rLl7A' target="_blank" rel="noopener noreferrer"><img src='img/sns-youtube-bk.png' alt='youtube-icon-02'></img></a>
+                </div>
                 <ul className="nav-menu-white">
                     <li className='nav-item-white'>
-                        <div to="" className='nav-links-white'>STUDIO</div>
+                        <NavLink to='/studio' className='nav-links-white' activeclassname='is-active'>
+                            STUDIO
+                        </NavLink>
+                        {/* <div to="/studio" className='nav-links-white'>STUDIO</div>
                         <ul className="nav-re-white">
 							<li className="nav-re-item-white">
 								<NavLink to='/studio' activeclassname='is-active'>전체대관</NavLink>
@@ -37,7 +45,7 @@ function NavbarWhite() {
 							<li className="nav-re-item-white">
 								<NavLink to='/studioroom' activeclassname='is-active'>스튜디오룸</NavLink>
 							</li>						
-                        </ul>
+                        </ul> */}
                     </li>
                     <li className='nav-item-white'>
                         <NavLink to='/equipment' className='nav-links-white' activeclassname='is-active'>
@@ -45,10 +53,15 @@ function NavbarWhite() {
                         </NavLink>
                     </li>
                     <li className='nav-item-white'>
-                        <NavLink to='/reservation' className='nav-links-white' activeclassname='is-active'>
+                        <NavLink to='/schedule' className='nav-links-white' activeclassname='is-active'>
                             RESERVATION
                         </NavLink>
                     </li>
+                    {/* <li className='nav-item-white'>
+                        <NavLink to='/reservation' className='nav-links-white' activeclassname='is-active'>
+                            RESERVATION
+                        </NavLink>
+                    </li> */}
                     <li className='nav-item-white'>
                         <NavLink to='/address' className='nav-links-white' activeclassname='is-active'>
                             ADDRESS
@@ -59,7 +72,10 @@ function NavbarWhite() {
                 <ul className={click ? 'm-nav-menu active' : 'm-nav-menu'}>
                     <div className='white-space'>
                         <li className='m-nav-item'>
-                            <div className='m-nav-links'  activeclassname='is-active' onClick={handleOpen}>STUDIO</div>
+                            <NavLink to='/studio' className='m-nav-links' activeclassname='is-active' onClick = {closeMobileMenu}>
+                                STUDIO
+                            </NavLink>
+                            {/* <div className='m-nav-links'  activeclassname='is-active' onClick={handleOpen}>STUDIO</div>
                             <ul className={open ? 'm-nav-re active' : 'm-nav-re' }>
                                 <li className="m-nav-re-item">
                                     <NavLink to='/studio' activeclassname='active' onClick = {closeMobileMenu}>전체대관</NavLink>
@@ -67,7 +83,7 @@ function NavbarWhite() {
                                 <li className="m-nav-re-item">
                                     <NavLink to='/studioroom' activeclassname='active' onClick = {closeMobileMenu}>스튜디오룸</NavLink>
                                 </li>						
-                            </ul>
+                            </ul> */}
                         </li>
                         <li className='m-nav-item'>
                             <NavLink to='/equipment' className='m-nav-links' activeclassname='is-active' onClick = {closeMobileMenu}>
@@ -75,7 +91,7 @@ function NavbarWhite() {
                             </NavLink>
                         </li>
                         <li className='m-nav-item'>
-                            <NavLink to='/reservation' className='m-nav-links' activeclassname='is-active'>
+                            <NavLink to='/schedule' className='m-nav-links' activeclassname='is-active'>
                                 RESERVATION
                             </NavLink>
                         </li>

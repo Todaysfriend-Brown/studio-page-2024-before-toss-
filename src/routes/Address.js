@@ -1,5 +1,5 @@
 import MobileNaverAPIMap from '../components/MobileNaverMapApi';
-import NavbarWhite from '../components/NavbarWhite';
+import NavbarWhite from '../components/structure/NavbarWhite';
 import NaverAPIMap from '../components/NaverMapApi';
 import styles from './Address.module.css';
 

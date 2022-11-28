@@ -1,4 +1,4 @@
-import NavbarWhite from '../components/NavbarWhite';
+import NavbarWhite from '../components/structure/NavbarWhite';
 import styles from './Equip.module.css';
 
 function Equip() {

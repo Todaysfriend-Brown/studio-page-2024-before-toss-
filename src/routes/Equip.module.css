@@ -1,29 +1,29 @@
 .container {
-	width: 1280px;
+	width: 1180px;
 	margin: auto;
 }
 
 .space_detail_wrap {
 	width: 100%;
 	margin: auto;
-	margin-top: 210px;
+	margin-top: 150px;
 }
 
 .space_detail {
 	width: fit-content;
 	margin: auto;
-	margin-bottom: 90px;
-	line-height: 1.7;
+	margin-bottom: 40px;
+	line-height: 1.6;
 }
 
 .space_detail p {
-	font-size: 24px;
+	font-size: 18px;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	text-align: center;
 }
 
 .space_detail h3 {
-	font-size: 24px;
+	font-size: 18px;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	font-weight: bold;
 	color: #F57933;
@@ -33,8 +33,8 @@
 .pageTitle_part {
 	width: 100%;
 	margin: auto;
-	padding: 110px 0;
-	height: 490px;
+	padding: 80px 0;
+	height: 365px;
 	border-top: 1px solid #707070;
 }
 
@@ -54,13 +54,13 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 }
 
 .page_title h2 {
-	width: 522px;
-	height: 88px;
+	width: 415px;
+	height: 70px;
 	border: 1px solid rgba(0,0,0,0.6);
 	border-radius: 50px;
 	font-family: noto-sans-cjk-kr, sans-serif;
-	font-size: 32px;
-	line-height: 88px;
+	font-size: 25px;
+	line-height: 70px;
 	font-weight: 500;
 	color: rgba(0,0,0,0.8);
 }
@@ -73,7 +73,7 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 .page_detail_line {
 	width: 100%;
 	float: left;
-	margin-bottom: 25px;
+	margin-bottom: 20px;
 }
 
 .page_detail_front {
@@ -83,7 +83,7 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 }
 
 .page_detail_front h3 {
-	font-size: 28px;
+	font-size: 22px;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	color: rgba(0,0,0,0.8);
 }
@@ -94,7 +94,7 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 }
 
 .page_detail_middle p {
-	font-size: 28px;
+	font-size: 22px;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	color: rgba(0,0,0,0.8);
 }
@@ -105,7 +105,7 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 }
 
 .page_detail_middle_back p {
-	font-size: 24px;
+	font-size: 18px;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	color: rgba(0,0,0,0.8);
 	line-height: 1.8;
@@ -118,7 +118,7 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 }
 
 .page_detail_back p {
-	font-size: 28px;
+	font-size: 22px;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	font-weight: 500;
 	color: rgba(0,0,0,0.8);
@@ -127,10 +127,11 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 .page_detail_bottom {
 	width: 100%;
 	float: left;
+	margin-top: 10px;
 }
 
 .page_detail_bottom p {
-	font-size: 24px;
+	font-size: 18px;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	padding-left: 12%;
 }
@@ -141,10 +142,18 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 	margin-bottom: 60px;
 }
 
+.room_space_img > img {
+	width: 100%;
+}
+
 .equip_space_img {
 	width: 100%;
 	margin: auto;
-	margin-bottom: 350px;
+	margin-bottom: 250px;
+}
+
+.equip_space_img > img {
+	width: 100%;
 }
 
 @media (max-width: 479px) {

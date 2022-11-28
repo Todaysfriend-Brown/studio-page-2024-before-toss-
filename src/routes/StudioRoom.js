@@ -1,4 +1,4 @@
-import NavbarWhite from '../components/NavbarWhite';
+import NavbarWhite from '../components/structure/NavbarWhite';
 import styles from './StudioRoom.module.css';
 import clsx from 'clsx';
 

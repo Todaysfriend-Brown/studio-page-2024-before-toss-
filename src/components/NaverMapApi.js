@@ -10,7 +10,7 @@ export const NaverAPIMap = (props) => {
       id={"map"}
       style={{
         width: '100%',
-        height: '428px',
+        height: '375px',
       }}
       defaultCenter={new navermaps.LatLng(37.475426, 126.961626)}
       defaultZoom={17}

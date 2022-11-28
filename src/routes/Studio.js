@@ -1,4 +1,4 @@
-import NavbarWhite from '../components/NavbarWhite';
+import NavbarWhite from '../components/structure/NavbarWhite';
 import styles from './Studio.module.css';
 import clsx from 'clsx';
 
@@ -10,7 +10,10 @@ function Studio() {
 			<div className={styles.container}>
 				<div className={styles.pageTitle_part}>
 					<div className={styles.page_title}>
-						<h2>전체대관(30평) <b>1시간 29,000원</b></h2>
+						<h2>전체대관(30평) <b>1시간 39,000원</b></h2>
+						<p className={styles.page_title_event}>
+							* 정기 사용 <b>최대 20% 할인</b> (별도 문의) *
+						</p>
 					</div>
 					<div className={styles.page_detail}>
 						<div className={styles.page_detail_line}>
@@ -18,8 +21,8 @@ function Studio() {
                 <h3>기본 인원</h3>
               </div>
               <div className={styles.page_detail_back}>
-                <p>3명 (추가인원 1인 5,000원)</p>
-								<p>※ 8명 초과 시 8명 비용만 결제하시면 됩니다</p>
+                <p>5명 (추가인원 1인 5,000원)</p>
+								<p>※ 11명부터는 추가 결제 없음(최대 15명 수용 가능)</p>
               </div>
             </div> 
             <div className={styles.page_detail_line}>
@@ -42,7 +45,8 @@ function Studio() {
 					</div>
 				</div>
 				<div className={styles.space_detail_wrap}>
-					<div id='concept1'>
+					<div id='concept1'></div>
+					<div>
 						<div className={styles.space_name}>
 							<div className={styles.space_mark}>컨셉01</div>
 							<div className={styles.space_title}>화이트 배경의 곡선 계단 ZONE</div>
@@ -62,8 +66,8 @@ function Studio() {
 					</div>
 
 					<div id='sofa'>
-						<div className={styles.space_name}>
-							<div className={styles.space_mark}>컨셉02</div>
+						<div className={styles.space_name} id='sofa'>
+							<div className={styles.space_mark} id='sofa'>컨셉02</div>
 							<div className={styles.space_title}>크림 소파와 원목 베이스 ZONE</div>
 						</div>
 						<div className={styles.space_detail}>
@@ -100,9 +104,9 @@ function Studio() {
 						</div>
 					</div>
 
-					<div id='concept4'>
-						<div className={styles.space_name}>
-							<div className={styles.space_mark}>컨셉04</div>
+					<div id='studioroom'>
+						<div className={styles.space_name} id='studioroom'>
+							<div className={styles.space_mark} id='studioroom'>컨셉04</div>
 							<div className={styles.space_title}>스튜디오룸 ZONE</div>
 						</div>
 						<div className={styles.space_detail}>
@@ -121,7 +125,7 @@ function Studio() {
 				</div>
 
 				<div className={styles.reserve_button_part}>
-					<a href="/reservation" className={clsx(styles.hall_reservation_btn, styles.total_total_btn)}>
+					<a href="/schedule" className={clsx(styles.hall_reservation_btn, styles.total_total_btn)}>
 						{/* <img src="img/naver-icon.png" alt='naver-icon' /> */}
 						<p>예약하기</p>
 					</a>

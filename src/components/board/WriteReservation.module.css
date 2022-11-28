@@ -1,0 +1,28 @@
+.container {
+	width: 1180px;
+	margin: auto;
+}
+
+.page_title_part {
+width: 100%;
+margin: auto;
+text-align: center;
+padding: 210px 0 120px;
+}
+
+.page_title {
+border: 2px solid rgba(0,0,0,0.8);
+border-radius: 30px;
+width: 300px;
+margin: auto;
+margin-bottom: 40px;
+}
+
+.page_title h3 {
+font-size: 32px;
+}
+
+.page_descript p {
+font-size: 24px;
+font-family: noto-sans-cjk-kr, sans-serif;
+}

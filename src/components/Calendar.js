@@ -21,7 +21,7 @@ function Calendar(){
 						eventColor={'#F2921D'}
 						navLinks={false}							
 						eventClick={false}
-						contentHeight={550}						
+						contentHeight={580}						
 					/>
 	)
 }

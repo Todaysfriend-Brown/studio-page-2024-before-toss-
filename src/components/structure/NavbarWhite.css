@@ -1,6 +1,6 @@
 .navbarWhite {
 	background-color: white;
-	height: 90px;
+	height: 60px;
 	/* display: flex;
 	justify-content: center;
 	align-items: center; */
@@ -16,7 +16,7 @@
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	height: 90px;
+	height: 60px;
 	/* max-width: 1320px; */
 }
 
@@ -25,10 +25,28 @@
 	justify-self: start;
 	cursor: pointer;
 	text-decoration: none;
-	font-size: 24px;
+	font-size: 18px;
 	display: flex;
 	align-items: center;
 	font-weight: 600;
+}
+
+.navbar-sns {
+	cursor: pointer;
+	text-decoration: none;
+	display: flex;
+	align-items: center;
+	line-height: 0;
+	margin-left: 40px;
+}
+
+.navbar-sns > a {
+	display: inline-block;
+	margin-right: 3px;
+}
+
+.navbar-sns > a > img {
+	width: 30px;
 }
 
 .nav-menu-white {
@@ -37,11 +55,11 @@
 	grid-gap: 10px;
 	width: 55vw;
 	justify-content: end;
-	max-width: 1075px;
+	max-width: 865px;
 }
 
 .nav-item-white {
-	font-size: 18px;
+	font-size: 14px;
 	font-weight: 700;
 	position: relative;
 }
@@ -91,7 +109,7 @@
 	align-items: center;
 	text-decoration: none;
 	padding: 0.5rem 1rem;
-	height: 90px;
+	height: 60px;
 }
 
 .nav-links-white.active {
@@ -99,7 +117,7 @@
 	color: #F57933 !important;
 }
 
-.nav-links:hover {
+.nav-links-white:hover {
 	color: #F57933;
 }
 

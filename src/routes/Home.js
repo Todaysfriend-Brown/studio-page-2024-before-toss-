@@ -5,7 +5,7 @@ import './slick-theme.css';
 import NaverAPIMap from '../components/NaverMapApi';
 import { FaChevronRight } from "react-icons/fa";
 import MobileNaverAPIMap from '../components/MobileNaverMapApi';
-import Navbar from '../components/Navbar';
+import Navbar from '../components/structure/Navbar';
 import { HashLink } from 'react-router-hash-link';
 import clsx from 'clsx';
 
@@ -26,7 +26,7 @@ function Home() {
     dots: false, 
     infinite: true, 
     speed: 500, 
-    slidesToShow: 4, 
+    slidesToShow: 6, 
     slidesToScroll: 1,
     arrows: true,
     responsive: [
@@ -108,9 +108,9 @@ function Home() {
                 <div className={styles.space_image_wrap}>
                   <h3 className={styles.space_concept}>concept 04</h3>
                   <h4 className={styles.space_zone}>스튜디오룸 ZONE</h4>
-                  <a href='/studioroom' className={styles.detail_btn_concept4}>
+                  <HashLink smooth to='/studio#studioroom' className={styles.detail_btn_concept4}>
                       자세히 보기
-                  </a>    
+                  </HashLink>   
                 </div>
                 <div className={styles.space_image_04}></div>                                      
               </div>
@@ -122,7 +122,7 @@ function Home() {
       <div className={styles.main_reservation_part}>
         <div className={styles.container}>
           <div className={styles.button_wrapper}>
-            <a href="/reservation" className={clsx(styles.reservation_button, styles.schedule_button)}>
+            <a href="/schedule" className={clsx(styles.reservation_button, styles.schedule_button)}>
               {/* <div className={styles.button_icon}>
                 <img src="img/naver-icon.png" alt="naver-icon" />
               </div> */}
