@@ -31,6 +31,8 @@ function GetData(reservationId, userObj) {
 		);
 	};
 
+	console.log(userObj.email)
+
 	const onDeleteClick = async () => {
 		const ok = window.confirm("게시물을 삭제해도 괜찮으십니까?");
 		if(ok) {
@@ -48,38 +50,87 @@ function GetData(reservationId, userObj) {
 	 
 	<>
 		{permit ? 
-			<div>
-				<h2 align="center">게시글 상세정보</h2>
-				<div className="voc-view-wrapper">
-						<div className="voc-view-row">
-								<label>게시글 번호</label>
-								<label>{ posts.id }</label>
-						</div>
-						<div className="voc-view-row">
-								<label>제목</label>
-								<label>{ posts.name }</label>
-						</div>
-						<div className="voc-view-row">
-								<label>작성일</label>
-								<label>{ posts.createdAt }</label>
-						</div>
-						<div className="voc-view-row">
-								<label>내용</label>
-								<div>
-										{
-										posts.post
-										}
-								</div>
-						</div>
+			
+			
+			<div className={styles.post_wrap}>				
+
+				<div className={styles.page_descript}>
+					<p>아래의 예약정보를 확인하여주세요</p>
 				</div>
-				<button onClick={()=>{navigate(`/reservation/${reservationId}/edit`)}}>수정</button>
-				<button onClick={onDeleteClick}>삭제</button>
-				<button onClick={() => navigate(-1)}>뒤로가기</button>
+
+				<div className={styles.wrap_title}>
+							<h3>예약내용</h3>							
+				</div>
+
+				<div className={styles.reserve_wrap}>
+
+						<div className={styles.detail_row}> 
+							<p className={styles.detail_sub}>예약날짜</p>
+							<p className={styles.detail_cont}>{ posts.date }</p>
+						</div>	
+
+						<div className={styles.detail_row}> 
+							<p className={styles.detail_sub}>예약시간</p>
+							<p className={styles.detail_cont}>{posts.time + "시"}</p>
+						</div>	
+				
+						<div className={styles.detail_row}> 
+							<p className={styles.detail_sub}>예약인원</p>
+							<p className={styles.detail_cont}>{ posts.count + "명"}</p>
+						</div>	
+
+						<div className={styles.detail_row}> 
+							<p className={styles.detail_sub}>주차여부</p>
+							<p className={styles.detail_cont}>{ posts.parking + "대" }</p>
+						</div>		
+
+						<div className={styles.detail_row}> 
+							<p className={styles.detail_sub}>옵션사항</p>
+							<p className={styles.detail_cont}>{ posts.option }</p>
+						</div>			
+
+						<div className={styles.detail_row}> 
+							<p className={styles.detail_sub}>촬영내용 및 전달사항</p>
+							<div className={styles.detail_cont}>
+								<p className={styles.detail_sub_cont}>{ posts.post }</p>						
+							</div>
+						</div>							
+
+				</div>			
+
+				<div className={styles.wrap_title}>
+							<h3>예약자 정보</h3>							
+				</div>	
+
+				<div className={styles.guest_wrap}>									
+				
+						<div className={styles.detail_row}> 
+							<p className={styles.detail_sub}>업체명(이름)</p>
+							<p className={styles.detail_cont}>{ posts.name }</p>
+						</div>							
+
+						<div className={styles.detail_row}> 
+							<p className={styles.detail_sub}>연락처</p>
+							<p className={styles.detail_cont}>{ posts.phoneNumuber }</p>
+						</div>						
+
+						<div className={styles.detail_row}> 
+							<p className={styles.detail_sub}>이메일(인증)</p>
+							<p className={styles.detail_cont}>{ userObj.email }</p>
+						</div>						
+																					
+				</div>	
+				<button className={styles.delete_button} onClick={onDeleteClick}>삭제</button>
+				<button className={styles.back_button} onClick={() => navigate(-1)}>뒤로가기</button>
 			</div>
 		:
-			<div>
-				<h2> 비밀글입니다</h2>
-				<button onClick={() => navigate(-1)}>뒤로가기</button>
+			<div className={styles.secret_wrap}>
+				<div className={styles.secret_line}>
+					<div className={styles.caution_mark}>!</div>
+					<h2 className={styles.secret_word}> 비밀글입니다</h2>
+				</div>
+				<button className={styles.back_button_02} onClick={() => navigate(-1)}>뒤로가기</button>
+				
 			</div>
 		}
 		
@@ -95,23 +146,20 @@ function ReservationView( {userObj} ) {
 
 	return (
 		<>
-			<NavbarWhite />
+		<NavbarWhite />
 	
-			<div className={styles.container}>
-				<div className={styles.page_title_part}>
-					<div className={styles.page_title}>
-						<h3>RESERVATION</h3>						
-					</div>
-					<div className={styles.page_descript}>
-						<p>아래 예약신청 버튼을 통해 원하는 예약날짜와 시간을 적어주세요</p>
-					</div>
+		<div className={styles.container}>
+			<div className={styles.page_title_part}>
+				<div className={styles.page_title}>
+					<h3>RESERVATION DETAILS</h3>						
 				</div>
-									
-				<div>					
-						{item}
-				</div> 
-		
 			</div>
+								
+			<div>					
+					{item}
+			</div> 
+	
+		</div>
 		</>
 	);
 

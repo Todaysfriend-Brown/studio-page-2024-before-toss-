@@ -1,23 +1,62 @@
 .common-table {
 	width: 80%;
 	margin: 0 auto;
-	text-align: center;
 	border-spacing: 0;
 }
+
 
 .common-table-header-column {
 	border-bottom: 1px solid #e8e8e8;
 	padding: 0;
-	font-size: 16px;
-	padding: 10px 5px;
+	font-size: 13px;
+	padding: 13px 5px;
 	font-weight: bold;
+	text-align: center;
+}
+
+.common-table-header-column:nth-child(1) {
+	width: 10%;
+}
+
+.common-table-header-column:nth-child(2) {
+	width: 53%;
+}
+
+.common-table-header-column:nth-child(3) {
+	width: 13%;
+}
+
+.common-table-header-column:nth-child(4) {
+	width: 18%;
+}
+
+.common-table-header-column:nth-child(5) {
+	width: 13%;
 }
 
 .common-table-row:hover {
-	background-color: #eceaea;
-	cursor: pointer;
+	background-color: #eceaea;	
 }
 
 .common-table-column {
-	padding: 10px 5px;
+	font-size: 12px;
+	padding: 12px 5px;
+	text-align: center;
+	border-bottom: 1px solid #f1f1f1;
+}
+
+.common-table-row > a {
+	color: black;
+	border-bottom: 1px solid #f1f1f1;
+	width: 100%;
+	display: block;
+}
+
+.common-table-row > a > .common-table-column {
+	border-bottom: none;
+}
+
+.common-table-row > a:hover {
+	cursor: pointer;
+	display: block;
 }

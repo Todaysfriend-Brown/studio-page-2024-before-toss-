@@ -22,9 +22,9 @@ function Footer() {
 								</div>
 								<div className={styles.sns_part}>
 									<h3>FOLLOW US</h3>
-									<a href='https://blog.naver.com/tryground/222756745495' target="_blank" rel="noopener noreferrer"><img src='img/blog-icon.png' alt='naver-blog-icon'></img></a>
-									<a href='https://www.instagram.com/tryground.studio'  target="_blank" rel="noopener noreferrer"><img src='img/insta-icon.png' alt='insta-icon'></img></a>
-									<a href='https://www.youtube.com/channel/UCeB5QsWqR5TVNu7pA6rLl7A' target="_blank" rel="noopener noreferrer"><img src='img/youtube-icon.png' alt='youtube-icon'></img></a>
+									<a href='https://blog.naver.com/tryground/222756745495' target="_blank" rel="noopener noreferrer"><img src='/img/blog-icon.png' alt='naver-blog-icon'></img></a>
+									<a href='https://www.instagram.com/tryground.studio'  target="_blank" rel="noopener noreferrer"><img src='/img/insta-icon.png' alt='insta-icon'></img></a>
+									<a href='https://www.youtube.com/channel/UCeB5QsWqR5TVNu7pA6rLl7A' target="_blank" rel="noopener noreferrer"><img src='/img/youtube-icon.png' alt='youtube-icon'></img></a>
 								</div>
 
 							</div>

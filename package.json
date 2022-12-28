@@ -3,9 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
+    "@emotion/react": "^11.10.5",
+    "@emotion/styled": "^11.10.5",
     "@fullcalendar/daygrid": "^5.11.2",
     "@fullcalendar/google-calendar": "^5.11.2",
     "@fullcalendar/react": "^5.11.2",
+    "@mui/material": "^5.10.17",
     "@testing-library/jest-dom": "^5.16.4",
     "@testing-library/react": "^13.2.0",
     "@testing-library/user-event": "^13.5.0",
@@ -17,11 +20,14 @@
     "react-dom": "^18.1.0",
     "react-icons": "^4.3.1",
     "react-naver-maps": "^0.0.13",
+    "react-paginate": "^8.1.4",
+    "react-pagination": "^1.0.0",
     "react-router-dom": "^6.3.0",
     "react-router-hash-link": "^2.4.3",
     "react-scripts": "5.0.1",
     "react-slick": "^0.29.0",
     "slick-carousel": "^1.8.1",
+    "styled-components": "^5.3.6",
     "web-vitals": "^2.1.4"
   },
   "scripts": {

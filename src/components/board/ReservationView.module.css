@@ -4,53 +4,198 @@
 }
 
 .page_title_part {
-width: 100%;
-margin: auto;
-text-align: center;
-padding: 210px 0 120px;
+	width: 100%;
+	margin: auto;
+	text-align: center;
+	padding: 210px 0 0;
 }
 
 .page_title {
-border: 2px solid rgba(0,0,0,0.8);
-border-radius: 30px;
-width: 300px;
-margin: auto;
-margin-bottom: 40px;
+	border: 2px solid rgba(0,0,0,0.8);
+	border-radius: 30px;
+	width: 410px;
+	margin: auto;
+	margin-bottom: 35px;
 }
 
 .page_title h3 {
-font-size: 32px;
+	font-size: 32px;
 }
 
-.page_descript p {
-font-size: 24px;
-font-family: noto-sans-cjk-kr, sans-serif;
+.post_wrap > .page_descript p {
+	font-size: 24px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	text-align: center;
+	margin-bottom: 60px;
 }
 
-
-.voc-view-wrapper {
-	width: 60%;
-	margin: 0 auto;
+.post_wrap {
+	width: 80%;
+	height: fit-content;
+	overflow: auto;
+	margin: auto;
+	font-family: noto-sans-cjk-kr, sans-serif;
 }
 
-.voc-view-go-list-btn {
-	border: 0;
-	padding: 10px;
-	background-color: #ffd9d9;
+.wrap_title {
+	background-color: #f57933;
+	color: white;
+	height: 70px;
+	line-height: 70px;
+	border-top-left-radius: 15px;
+	border-top-right-radius: 15px;
+	font-size: 18px;
+	padding-left: 3%;
 }
 
-.voc-view-row {
-	margin: 10px 0;
-	display: flex;
+.reserve_wrap {
+	width: 100%;
+	height: fit-content;
+	overflow: auto;
+	border: 2px solid #f57933;
+	border-bottom-left-radius: 15px;
+	border-bottom-right-radius: 15px;
+	margin-bottom: 40px;	
+	padding-top: 1%;
 }
 
-.voc-view-row>label:first-child {
-	margin: 10px 0;
-	width: 30%;
+.reserve_wrap > .detail_row:nth-child(6) > p,
+.reserve_wrap > .detail_row:nth-child(6) > div {
+	border-bottom: none;
+	height: fit-content;
+	overflow: auto;
+}
+
+.guest_wrap {
+	width: 100%;
+	height: 205px;
+	border: 2px solid #f57933;	
+	border-bottom-left-radius: 15px;
+	border-bottom-right-radius: 15px;
+	margin-bottom: 40px;
+	padding-top: 1%;
+}
+
+.guest_wrap > .detail_row:nth-child(3) > p,
+.guest_wrap > .detail_row:nth-child(3) > div {
+	border-bottom: none;
+}
+
+.post_wrap .detail_row {
+	width: 93%;
+	margin: auto;	
+	height: 60px;
+	font-size: 16px;
+}
+
+.detail_sub {
+	width: 24%;
+	height: 60px;
+	line-height: 60px;
+	padding-left: 2%;
+	float: left;
 	font-weight: bold;
+	border-bottom: 1px solid #f57933;
+	box-sizing: border-box;
 }
 
-.voc-view-row>*:nth-child(2) {
-	margin: 10px 0;
-	width: 70%;
+
+.detail_cont {
+	width: 76%;
+	height: 60px;
+	line-height: 60px;
+	float: left;
+	border: none;
+	outline: none;
+	border-bottom: 1px solid #f57933;
+	font-family: noto-sans-cjk-kr, sans-serif;
+}
+ 
+.detail_sub_cont {
+	font-size: 16px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+}
+
+.delete_button {
+	display: block;
+	background: #f57933;
+	width: 100px;
+	height: 40px;
+	border-radius: 9px;
+	text-align: center;
+	float: right;
+	line-height: 40px;
+	font-size: 17px;
+	color: white;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	border: none;
+	cursor: pointer;
+	margin-bottom: 70px;
+}
+
+.back_button {
+	display: block;
+	background: #f57933;
+	width: 100px;
+	height: 40px;
+	border-radius: 9px;
+	text-align: center;
+	float: left;
+	line-height: 40px;
+	font-size: 17px;
+	color: white;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	border: none;
+	cursor: pointer;
+	margin-bottom: 70px;
+}
+
+.secret_wrap {
+	width: 100%;
+	margin: auto;
+	text-align: center;
+	height: 700px;
+	margin-top: 90px;
+}
+
+.secret_line {
+	width: 500px;
+	height: 500px;
+	line-height: 500px;
+	border: 12px solid #f57933;
+	border-radius: 50%;
+	text-align: center;
+	margin: auto;
+	margin-bottom: 80px;
+}
+
+.caution_mark {
+	font-size: 180px;
+	color: #f57933;
+	width: 500px;
+	height: 50%;
+	line-height: 340px;
+}
+
+.secret_word {
+	width: 500px;
+	height: 250px;
+	line-height: 200px;
+	font-size: 30px;
+}
+
+.back_button_02 {
+	display: block;
+	background: #f57933;
+	width: 100px;
+	height: 40px;
+	border-radius: 9px;
+	text-align: center;    
+	line-height: 40px;
+	font-size: 17px;
+	color: white;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	border: none;
+	margin: auto;
+	cursor: pointer;
 }

@@ -15,6 +15,7 @@ import { authService } from "./firebase";
 
 import { useEffect, useState } from "react";
 import Auth from "./components/board/Auth";
+import Search from "./components/board/Search";
 
 function App() {
   const [init, setInit] = useState(false)
@@ -45,12 +46,7 @@ function App() {
         <Route path="/schedule" element={<Schedule />} ></Route>   
         <Route path="/address" element={<Address />} ></Route>     
         <Route path="/reservation" element={<Reservation userObj={userObj} />}  ></Route> 
-        {/* { userObj ? (
-            <Route path="/reservation" element={<Reservation userObj={userObj} />}  ></Route> 
-          ) : (
-            <Route path="/reservation" element={<Reservation />}  ></Route>  
-          )
-        } */}
+        <Route path="/search" element={<Search />}  ></Route> 
 
         { userObj ? (
             <Route path="/reservation/:reservationId" element={<ReservationView userObj={userObj} />}  ></Route> 

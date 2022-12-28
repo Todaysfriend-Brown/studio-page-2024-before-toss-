@@ -40,23 +40,7 @@ const Auth = () => {
 		
 		
 		event.preventDefault();
-		// try {
-		// 	let data;
-		// 	const auth = getAuth();
-		// 	if(newAccount) {
-		// 		data = await createUserWithEmailAndPassword(
-		// 			auth,
-		// 			email,
-		// 			password
-		// 		);
-		// 	} else {				
-		// 		data = await signInWithEmailAndPassword(auth, email, password);
-		// 	}
-		// 	console.log(data);
-			
-		// } catch(error) {
-		// 	setError(error.message);
-		// }
+	
 		try {
       let data;
 			const auth = getAuth();
@@ -78,8 +62,16 @@ const Auth = () => {
       }
       console.log(data);
     } catch (error) {
-      setError(error.message);
-    }		
+			var errorCode = error.code;
+			
+			if (errorCode === 'auth/email-already-in-use') {
+				setError("해당 이메일은 이미 사용중입니다");
+			} if (errorCode === 'auth/wrong-password') {
+				setError("비밀번호가 올바르지 않습니다");
+			} if (errorCode === 'auth/user-not-found') {
+				setError("해당 이메일은 처음 인증이 필요합니다");
+			} 
+		}		
   
 	}
 
@@ -89,16 +81,31 @@ const Auth = () => {
 		<>
 			<NavbarWhite />
 			<div className={styles.container}>
-				<div className={styles.authwrap}>
-					<form onSubmit={onSubmit}>
-						<input type="text" name="email" placeholder="email" value={email} onChange={onChange} required />
-						<input type="password" name="password" placeholder="password" value={password} onChange={onChange} required />
-						{error}
-						<input type="submit" value={ newAccount ? "회원가입" : "로그인"} />						
-					</form>
-					<span onClick={toggleAccount} >{newAccount ? "아이디가 있어요" : "처음 가입이예요"}</span>						
-					<button name="google" onClick={onSocialClick} >Continue with Google</button>
-				</div>
+					<div className={styles.page_title_part}>
+						<div className={styles.page_title}>
+							<h3>RESERVATION</h3>						
+						</div>
+						<div className={styles.page_descript}>
+							<p>본인 인증이 필요합니다</p>
+						</div>
+					</div>
+
+					<div className={styles.authwrap}>
+						<div className={styles.authBox}>
+							<form className={styles.writeBox} onSubmit={onSubmit}>
+								<input type="text" name="email" placeholder="E-mail" value={email} onChange={onChange} required onfocus=""  nblur="this.placeholder='E-mail'" />
+								<input type="password" name="password" placeholder="Password" value={password} onChange={onChange} required />
+								<div className={styles.errors}>{error}</div>
+								<input type="submit" value={ newAccount ? "처음 방문이예요" : "기존 인증하기"} />						
+							</form>
+							<span onClick={toggleAccount} className={styles.toggleBtn}>{newAccount ? "저번에 인증했어요" : "처음 방문이예요"}</span>
+
+							<div className={styles.google_wrap}>
+								<div className={styles.google_wrap_subject}>간편 인증</div>
+								<button className={styles.google_login} name="google" onClick={onSocialClick}><img src="/img/google-icon.png" alt="google-icon"></img><p>구글 인증하기</p></button>
+							</div>
+						</div>
+					</div>
 			</div>
 		</>
 	)

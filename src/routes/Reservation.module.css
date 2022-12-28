@@ -4,42 +4,121 @@
 }
 
 .page_title_part {
-width: 100%;
-margin: auto;
-text-align: center;
-padding: 210px 0 120px;
+	width: 100%;
+	margin: auto;
+	text-align: center;
+	padding: 160px 0 50px;
 }
 
 .page_title {
-border: 2px solid rgba(0,0,0,0.8);
-border-radius: 30px;
-width: 300px;
-margin: auto;
-margin-bottom: 40px;
+	border: 2px solid rgba(0,0,0,0.8);
+	border-radius: 30px;
+	width: 225px;
+	margin: auto;
+	margin-bottom: 35px;
+	height: 45px;
+	line-height: 41px;
 }
 
 .page_title h3 {
-font-size: 32px;
+	font-size: 25px;
 }
 
 .page_descript p {
-font-size: 24px;
-font-family: noto-sans-cjk-kr, sans-serif;
+	font-size: 19px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+}
+
+.board_wrap {
+	margin: auto;
+	width: 100%;
+}
+
+.userCheck {
+	width: 100%;
+	text-align: right;
+	font-size: 18px;
+  font-family: noto-sans-cjk-kr, sans-serif;
+	margin-bottom: 40px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  cursor: pointer;
+	margin-right: 3vw;
+}
+
+.pagination a {
+  padding: 10px;
+  border-radius: 5px;
+	margin: 10px;
+	font-size: 13px;
+	/* background-color: #F57933;
+	border: 1px solid #fff; */
+}
+
+.pagination__link {
+  font-weight: bold;
+}
+
+.pagination__link__active a {
+  color: #000 !important;
+	font-size: 13px;
+	font-weight: bold;
+	-webkit-tap-highlight-color : transparent !important
+}
+
+.pagination__link__disabled a {
+  color: rgb(209, 205, 222);
+}
+
+.search_bar {
+	text-align: center;
+	width: 100%;
+	margin-top: 2vw;
+	margin-bottom: 2vw;
+}
+
+.search_writter {
+	width: 210px;
+	height: 26px;
+	box-sizing: content-box;
+	border: 1px solid #d5d5d5;
+}
+
+.search_btn {
+	width: 35px;
+	height: 30px;
+	margin-left: 7px;
+	background-color: #F57933;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	color: white;
+	border: none;
+	box-sizing: content-box;
+	line-height: 30px;
+	font-size: 15px;
+	border-radius: 5px;
 }
 
 .write_button {
-	width: 125px;
-	height: 50px;
-	border: 1px solid #F57933;
-	border-radius: 15px;
-	text-align: center;
-	background: #F57933;
+	width: 78%;
 	margin: auto;
+	height: 50px;
+	margin-bottom: 7vw;
 }
 
 .write_button a {
-	line-height: 45px;
-	font-size: 20px;
+	display: block;
+	background: #f57933;
+	width: 100px;
+	height: 40px;
+	border-radius: 9px;
+	text-align: center;
+	float: right;
+	line-height: 40px;
+	font-size: 17px;
 	color: white;
 	font-family: noto-sans-cjk-kr, sans-serif;
 }

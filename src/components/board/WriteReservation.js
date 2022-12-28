@@ -6,7 +6,6 @@ import NavbarWhite from '../structure/NavbarWhite';
 import styles from './WriteReservation.module.css';
 import moment from 'moment';
 
-
 function WriteReservation( {userObj} ) {
 
 	const navigate = useNavigate();
@@ -18,6 +17,9 @@ function WriteReservation( {userObj} ) {
 	const [ count, setCount] = useState("");
 	const [ phoneNumuber, setPhoneNumber] = useState("");
 	const [ post, setPost] = useState("");
+	const [ parking, setParking] = useState("");
+	const [ option, setOption] = useState("");
+	const [ confirm, setconfirm] = useState(false);
 
 	const onSubmit = async (event) => {
 		event.preventDefault();	
@@ -28,7 +30,10 @@ function WriteReservation( {userObj} ) {
 			name,
 			count,
 			phoneNumuber,
+			parking,
+			option,
 			post,
+			confirm,
       createdAt: moment().format('YYYY-MM-DD'),
 			creatorId: userObj.uid
 		})	
@@ -39,7 +44,7 @@ function WriteReservation( {userObj} ) {
 	const onChange = (e) => {
 		const {id , value} = e.target;
 		if(id === "title"){			
-			setTitle("예약합니다");
+			setTitle('예약합니다');
 		}
 		if(id === "date"){
 			setDate(value);
@@ -56,10 +61,15 @@ function WriteReservation( {userObj} ) {
 		if(id === "phone-number"){
 				setPhoneNumber(value);
 		}
+		if(id === "parking"){
+			setParking(value);
+		}
+		if(id === "option"){
+			setOption(value);
+		}
 		if(id === "post"){
 			setPost(value);
-	}
-			;
+		};		
 	}
 
 	return (
@@ -78,36 +88,61 @@ function WriteReservation( {userObj} ) {
 			
 				<div className={styles.form_wrap}>
 					<form onSubmit={onSubmit}>
-						<div> 제목
-							<input type="text" id='title' defaultValue="예약합니다" ></input>
+						<div className={styles.input_row}> 
+							<p className={styles.input_sub}>제목</p>
+							<p className={styles.input} type="text" id='title'>예약합니다.</p>
 						</div>
 						
-						<div> 예약날짜
-							<input type="date" id="date" onChange = {(e) => onChange(e)} required placeholder='ex. 2022/10/11' defaultValue={date}></input>
+						<div className={styles.input_row}> 
+							<p className={styles.input_sub}>예약날짜</p>
+							<input className={styles.input_cont} type="date" id="date" onChange = {(e) => onChange(e)} required placeholder='ex. 2022/10/11' defaultValue={date}></input>
 						</div>
 
-						<div> 예약시간
-							<input type="text" id="time" onChange = {(e) => onChange(e)} required placeholder='ex. 17~21' defaultValue={time}></input>
+						<div className={styles.input_row}> 
+							<p className={styles.input_sub}>예약시간</p>
+							<input className={styles.input_cont} type="text" id="time" onChange = {(e) => onChange(e)} required placeholder='ex. 17 ~ 21시' defaultValue={time}></input>
+							<p className={styles.input_detail}>*분 단위로 예약이 불가능하며, 시간 단위로 예약이 가능합니다</p>
 						</div>
 
-						<div> 업체명(이름)
-							<input onChange = {(e) => onChange(e)} type="text" id="name" required defaultValue={name}></input>
+						<div className={styles.input_row}> 
+							<p className={styles.input_sub}>업체명(이름)</p>
+							<input className={styles.input_cont} onChange = {(e) => onChange(e)} type="text" id="name" required placeholder='업체명(이름)' defaultValue={name}></input>				
 						</div>						
 
-						<div> 인원
-							<input onChange = {(e) => onChange(e)} type="number" placeholder='ex. 6명' required id="count" defaultValue={count}></input>
+						<div className={styles.input_row}> 
+							<p className={styles.input_sub}>인원</p>
+							<input className={styles.input_cont} onChange = {(e) => onChange(e)} type="number" placeholder='ex. 6명' required id="count" defaultValue={count}></input>
+							<p className={styles.input_detail}>*기본인원 5명으로 추가 인원이 있을경우 추가요금이 발생합니다</p>
 						</div>
 
-						<div> 전화번호
-							<input type="tel" onChange = {(e) => onChange(e)} id="phone-number" required defaultValue={phoneNumuber}></input>
+						<div className={styles.input_row}> 
+							<p className={styles.input_sub}>주차여부</p>
+							<input className={styles.input_cont} onChange = {(e) => onChange(e)} type="number" placeholder='ex. 2대' required id="parking" defaultValue={parking}></input>
+							<p className={styles.input_detail}>*주차 2대 가능하며, 3대 이상 시 공영주차장 이용해주셔야 합니다 </p>
 						</div>
 
-						<div> 예약내용
-						{/* <input type="text" placeholder='업체명(이름):<br>인원:' onChange = {(e) => onChange(e)} id="post" defaultValue={post}></input> */}
-						<textarea type="text" placeholder='원하시는 내용을 적어주세요. &#13;&#10; 입금 확인이되면 예약이 확정됩니다' onChange = {(e) => onChange(e)} id="post" defaultValue={post}></textarea>
+						<div className={styles.input_row}> 
+							<p className={styles.input_sub}>연락처</p>
+							<input className={styles.input_cont} type="tel" onChange = {(e) => onChange(e)} id="phone-number" placeholder='010-xxxx-xxxx' required defaultValue={phoneNumuber}></input>
 						</div>
 
-						<input type='submit'></input>
+						<div className={styles.input_row}> 
+							<p className={styles.input_sub}>옵션 추가여부</p>
+							<input className={styles.input_cont} type="text" onChange = {(e) => onChange(e)} id="option" placeholder='ex. 카메라 2대, SD카드 2개' defaultValue={option}></input>
+						</div>
+
+						<div className={styles.input_row}> 
+							{/* <input type="text" placeholder='업체명(이름):<br>인원:' onChange = {(e) => onChange(e)} id="post" defaultValue={post}></input> */}
+							<textarea type="text" placeholder='촬용 내용 및 전달 사항을 적어주세요' onChange = {(e) => onChange(e)} id="post" defaultValue={post}></textarea>
+						</div>
+
+						<div className={styles.back_button}>
+							<button onClick={() => navigate(-1)}>뒤로가기</button>
+						</div>
+
+						<div className={styles.write_button}>
+							<input type='submit' value="신청"></input>
+						</div>
 
 					</form>
 

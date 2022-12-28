@@ -28,9 +28,9 @@ function NavbarWhite() {
                     TRYGROUND studio                  
                 </Link>
                 <div className='navbar-sns'>
-                    <a href='https://blog.naver.com/tryground/222756745495' target="_blank" rel="noopener noreferrer"><img src='img/sns-blog-bk.png' alt='naver-blog-icon'></img></a>
-                    <a href='https://www.instagram.com/tryground.studio'  target="_blank" rel="noopener noreferrer"><img src='img/sns-insta-bk.png' alt='insta-icon'></img></a>
-                    <a href='https://www.youtube.com/channel/UCeB5QsWqR5TVNu7pA6rLl7A' target="_blank" rel="noopener noreferrer"><img src='img/sns-youtube-bk.png' alt='youtube-icon-02'></img></a>
+                    <a href='https://blog.naver.com/tryground/222756745495' target="_blank" rel="noopener noreferrer"><img src={'/img/sns-blog-bk.png'} alt='naver-blog-icon'></img></a>
+                    <a href='https://www.instagram.com/tryground.studio'  target="_blank" rel="noopener noreferrer"><img src={'/img/sns-insta-bk.png'} alt='insta-icon'></img></a>
+                    <a href='https://www.youtube.com/channel/UCeB5QsWqR5TVNu7pA6rLl7A' target="_blank" rel="noopener noreferrer"><img src='/img/sns-youtube-bk.png' alt='youtube-icon-02'></img></a>
                 </div>
                 <ul className="nav-menu-white">
                     <li className='nav-item-white'>

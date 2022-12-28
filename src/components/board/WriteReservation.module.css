@@ -26,3 +26,135 @@ font-size: 32px;
 font-size: 24px;
 font-family: noto-sans-cjk-kr, sans-serif;
 }
+
+.form_wrap {
+	width: 80%;
+	height: 52vw;
+	max-height:900px ;
+	margin: auto;
+	font-family: noto-sans-cjk-kr, sans-serif;
+}
+
+.form_wrap .input_row {
+	width: 100%;
+	float: left;
+	margin-bottom: 35px;
+	font-size: 16px;
+}
+
+.input_sub {
+	width: 15%;
+	float: left;
+	font-weight: bold;
+}
+
+.input_row:nth-child(4) > .input_cont {
+	width: 13%;
+}
+
+.input_row:nth-child(7) > .input_cont {
+	width: 13%;
+}
+
+.input_row:nth-child(8) > .input_cont {
+	width: 25% !important;
+}
+
+.input_cont {
+	width: 10%;
+	float: left;
+	border: none;
+	outline: none;
+	border-bottom: 1px solid #f57933;
+	font-family: noto-sans-cjk-kr, sans-serif;
+}
+
+.input_cont::placeholder {
+	color: #666666;
+	
+}
+
+.input_cont:hover {
+	border-bottom: 2px solid #f57933;
+}
+
+.input_cont:focus-visible {
+	border-bottom: 2.8px solid #f57933;
+}
+
+.input_detail {
+	width: 100%;
+	float: left;
+	margin-left: 15%;
+	font-size: 13px;
+	color: rgba(0,0,0,0.8);
+	margin-top: 6px;
+}
+
+.input_row > textarea {
+	width: 100%;
+	margin: auto;
+	height: 10em;
+	border: 1px solid #d5d5d5;
+	font-size: 14px;
+	padding-left: 11px;
+	padding-top: 10px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+}
+
+.input_row > textarea::placeholder {
+	font-family: noto-sans-cjk-kr, sans-serif;
+	font-size: 13px;
+}
+
+.input_row > textarea:focus-visible {
+	border-color: #f57933;
+}
+
+.write_button {
+	display: block;
+	background: #f57933;
+	width: 100px;
+	height: 40px;
+	border-radius: 9px;
+	text-align: center;
+	float: right;
+	line-height: 40px;
+	font-size: 17px;
+	color: white;
+	font-family: noto-sans-cjk-kr, sans-serif;
+}
+
+.write_button input[type=submit] {
+	text-decoration: none;
+	border: none;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	color: white;
+	background-color: #f57933;
+	font-size: 17px;
+	letter-spacing: 5px;
+}
+
+.back_button {
+	display: block;
+	background: #f57933;
+	width: 100px;
+	height: 40px;
+	border-radius: 9px;
+	text-align: center;
+	float: left;
+	line-height: 40px;
+	font-size: 17px;
+	color: white;
+	font-family: noto-sans-cjk-kr, sans-serif;
+}
+
+.back_button > button {
+	text-decoration: none;
+	border: none;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	color: white;
+	background-color: #f57933;
+	font-size: 17px;
+	
+}
