@@ -1,0 +1,83 @@
+.container {
+	width: 1180px;
+	margin: auto;
+}
+
+.page_title_part {
+width: 100%;
+margin: auto;
+text-align: center;
+padding: 210px 0 0px;
+}
+
+.page_title {
+border: 2px solid rgba(0,0,0,0.8);
+border-radius: 30px;
+width: 300px;
+margin: auto;
+margin-bottom: 40px;
+}
+
+.page_title h3 {
+font-size: 32px;
+}
+
+.page_descript p {
+font-size: 24px;
+font-family: noto-sans-cjk-kr, sans-serif;
+}
+
+.board_wrap {
+	margin-bottom: 5vw;
+}
+
+.secret_wrap {
+	width: 100%;
+	margin: auto;
+	text-align: center;
+	height: fit-content;
+	margin-top: 90px;
+}
+
+.secret_line {
+	width: 500px;
+	height: 500px;
+	line-height: 500px;
+	border: 12px solid #f57933;
+	border-radius: 50%;
+	text-align: center;
+	margin: auto;
+	margin-bottom: 80px;
+}
+
+.caution_mark {
+	font-size: 180px;
+	color: #f57933;
+	width: 476px;
+	height: 50%;
+	line-height: 340px;
+}
+
+.secret_word {
+	width: 500px;
+	height: 250px;
+	line-height: 200px;
+	font-size: 24px;
+}
+
+.back_button_02 {
+	display: block;
+	background: #f57933;
+	width: 100px;
+	height: 40px;
+	border-radius: 9px;
+	text-align: center;    
+	line-height: 40px;
+	font-size: 17px;
+	color: white;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	border: none;
+	margin: auto;
+	cursor: pointer;
+	margin-top: 90px;
+}
