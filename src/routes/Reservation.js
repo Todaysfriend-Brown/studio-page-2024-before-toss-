@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import CommonTable from '../components/board/CommonTable';
 import CommonTableColumn from '../components/board/CommonTableColumn';
 import CommonTableRow from '../components/board/CommonTableRow';
@@ -103,10 +103,10 @@ function Reservation( {userObj} ) {
 						<h3>RESERVATION</h3>						
 					</div>
 					<div className={styles.page_descript}>
-						<p>아래 예약신청 버튼을 통해 원하는 예약날짜와 시간을 적어주세요</p>
+						<p>아래 [예약신청] 버튼을 통해 원하는 예약날짜와 시간을 신청해 주세요</p>
 					</div>
 				</div>
-
+				
 				<div className={styles.board_wrap}>					
 					
 					<CommonTable headersName={['No', '제목', '확정', '등록일', '작성자']}>						

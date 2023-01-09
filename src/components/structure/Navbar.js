@@ -6,13 +6,13 @@ import './Navbar.css';
 function Navbar() {
 
 	const [click, setClick] = useState(false);
-    const [open, setOpen] = useState(false);
+    // const [open, setOpen] = useState(false);
 
-    const handleOpen = () => {
-        setOpen(!open);
+    // const handleOpen = () => {
+    //     setOpen(!open);
 
-        return false;
-    } 
+    //     return false;
+    // } 
     const handleClick = () => {
         setClick(!click);
 
@@ -53,15 +53,15 @@ function Navbar() {
                         </NavLink>
                     </li>
                     <li className='nav-item'>
-                        <NavLink to='/schedule' className='nav-links' activeclassname='is-active'onClick = {closeMobileMenu}>
-                            RESERVATION
-                        </NavLink>
-                    </li>
-                    {/* <li className='nav-item'>
                         <NavLink to='/reservation' className='nav-links' activeclassname='is-active'onClick = {closeMobileMenu}>
                             RESERVATION  
                         </NavLink>
-                    </li> */}
+                    </li>
+                    <li className='nav-item'>
+                        <NavLink to='/schedule' className='nav-links' activeclassname='is-active'onClick = {closeMobileMenu}>
+                            SCHEDULE
+                        </NavLink>
+                    </li>                    
                     <li className='nav-item'>
                         <NavLink to='/address' className='nav-links' activeclassname='is-active'onClick = {closeMobileMenu}>
                             ADDRESS
@@ -91,15 +91,15 @@ function Navbar() {
                             </NavLink>
                         </li>
                         <li className='m-nav-item'>
-                            <NavLink to='/schedule' className='m-nav-links' activeclassname='is-active'>
-                                RESERVATION
-                            </NavLink>
-                        </li>
-                        {/* <li className='m-nav-item'>
                             <NavLink to='/reservation' className='m-nav-links' activeclassname='is-active'>
                                 RESERVATION
                             </NavLink>
-                        </li> */}
+                        </li>
+                        <li className='m-nav-item'>
+                            <NavLink to='/schedule' className='m-nav-links' activeclassname='is-active'>
+                                SCHEDULE
+                            </NavLink>
+                        </li>                        
                         <li className='m-nav-item'>
                             <NavLink to='/address' className='m-nav-links' activeclassname='is-active'>
                                 ADDRESS

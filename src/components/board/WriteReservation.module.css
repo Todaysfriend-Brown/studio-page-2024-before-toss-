@@ -7,7 +7,7 @@
 width: 100%;
 margin: auto;
 text-align: center;
-padding: 210px 0 120px;
+padding: 210px 0 40px;
 }
 
 .page_title {
@@ -27,12 +27,38 @@ font-size: 24px;
 font-family: noto-sans-cjk-kr, sans-serif;
 }
 
+.guide_wrap {
+	width: 100%;
+	margin: auto;
+	margin-bottom: 60px;
+}
+
+.guide_part {
+	width: 80%;
+	margin: auto;
+	background-color: rgba(0,0,0,0.1);
+	padding: 3%;
+	border-radius: 15px;
+}
+
+.guide_part p {
+	font-size: 16px;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	margin-bottom: 18px;
+	color:rgba(0,0,0,0.8);
+}
+
+.guide_part p:last-child {
+	margin-bottom: 0px;
+}
+
 .form_wrap {
 	width: 80%;
 	height: 52vw;
 	max-height:900px ;
 	margin: auto;
 	font-family: noto-sans-cjk-kr, sans-serif;
+	padding-left: 2%;
 }
 
 .form_wrap .input_row {
@@ -54,6 +80,10 @@ font-family: noto-sans-cjk-kr, sans-serif;
 
 .input_row:nth-child(7) > .input_cont {
 	width: 13%;
+}
+
+.input_row:nth-child(8) {
+	margin-bottom: 48px;	
 }
 
 .input_row:nth-child(8) > .input_cont {

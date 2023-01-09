@@ -19,11 +19,11 @@
 }
 
 .common-table-header-column:nth-child(2) {
-	width: 53%;
+	width: 45%;
 }
 
 .common-table-header-column:nth-child(3) {
-	width: 13%;
+	width: 10%;
 }
 
 .common-table-header-column:nth-child(4) {
@@ -31,7 +31,7 @@
 }
 
 .common-table-header-column:nth-child(5) {
-	width: 13%;
+	width: 17%;
 }
 
 .common-table-row:hover {

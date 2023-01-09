@@ -157,7 +157,7 @@ function Home() {
                 <h2>E-MAIL</h2>
               </div>
               <div className={styles.address_back}>
-                <p>tryground@todaysfriend.com</p>
+                <p>service@tryground.co.kr</p>
               </div>
             </div> 
             <div className={styles.address_line}>

@@ -21,8 +21,7 @@ function Studio() {
                 <h3>기본 인원</h3>
               </div>
               <div className={styles.page_detail_back}>
-                <p>5명 (추가인원 1인 5,000원)</p>
-								<p>※ 11명부터는 추가 결제 없음(최대 15명 수용 가능)</p>
+                <p>5명 (추가인원 1인 5,000원)</p>							
               </div>
             </div> 
             <div className={styles.page_detail_line}>

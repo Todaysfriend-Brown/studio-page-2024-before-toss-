@@ -6,13 +6,13 @@ import './NavbarWhite.css';
 function NavbarWhite() {
 
     const [click, setClick] = useState(false);
-    const [open, setOpen] = useState(false);
+    // const [open, setOpen] = useState(false);
 
-    const handleOpen = () => {
-        setOpen(!open);
+    // const handleOpen = () => {
+    //     setOpen(!open);
 
-        return false;
-    } 
+    //     return false;
+    // } 
     const handleClick = () => {
         setClick(!click);
 
@@ -52,16 +52,17 @@ function NavbarWhite() {
                             EQUIPMENT
                         </NavLink>
                     </li>
-                    <li className='nav-item-white'>
-                        <NavLink to='/schedule' className='nav-links-white' activeclassname='is-active'>
-                            RESERVATION
-                        </NavLink>
-                    </li>
-                    {/* <li className='nav-item-white'>
+                     <li className='nav-item-white'>
                         <NavLink to='/reservation' className='nav-links-white' activeclassname='is-active'>
                             RESERVATION
                         </NavLink>
-                    </li> */}
+                    </li>
+                    <li className='nav-item-white'>
+                        <NavLink to='/schedule' className='nav-links-white' activeclassname='is-active'>
+                            SCHEDULE
+                        </NavLink>
+                    </li>
+                   
                     <li className='nav-item-white'>
                         <NavLink to='/address' className='nav-links-white' activeclassname='is-active'>
                             ADDRESS
@@ -91,8 +92,13 @@ function NavbarWhite() {
                             </NavLink>
                         </li>
                         <li className='m-nav-item'>
-                            <NavLink to='/schedule' className='m-nav-links' activeclassname='is-active'>
+                            <NavLink to='/reservation' className='m-nav-links' activeclassname='is-active'>
                                 RESERVATION
+                            </NavLink>
+                        </li>
+                        <li className='m-nav-item'>
+                            <NavLink to='/schedule' className='m-nav-links' activeclassname='is-active'>
+                                SCHEDULE
                             </NavLink>
                         </li>
                         <li className='m-nav-item'>

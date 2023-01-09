@@ -8,7 +8,6 @@ import {
 } from "firebase/auth";
 import NavbarWhite from "../structure/NavbarWhite";
 import styles from './Auth.module.css';
-import { authService } from "../../firebase";
 
 const Auth = () => {
 	const [email, setEmail] = useState("");
@@ -96,7 +95,7 @@ const Auth = () => {
 								<input type="text" name="email" placeholder="E-mail" value={email} onChange={onChange} required onfocus=""  nblur="this.placeholder='E-mail'" />
 								<input type="password" name="password" placeholder="Password" value={password} onChange={onChange} required />
 								<div className={styles.errors}>{error}</div>
-								<input type="submit" value={ newAccount ? "처음 방문이예요" : "기존 인증하기"} />						
+								<input type="submit" value={ newAccount ? "처음 방문이에요" : "기존 인증하기"} />						
 							</form>
 							<span onClick={toggleAccount} className={styles.toggleBtn}>{newAccount ? "저번에 인증했어요" : "처음 방문이예요"}</span>
 

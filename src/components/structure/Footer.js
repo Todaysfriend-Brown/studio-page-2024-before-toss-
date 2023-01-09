@@ -18,7 +18,7 @@ function Footer() {
 									<h3>CONTACT US</h3>									
 									<p>[ 스튜디오 ] 서울시 관악구 낙성대역4길 3, 4층</p>
 									<p>전화 : 070-4422-8060</p>
-									<p>이메일 : tryground@todaysfriend.com</p>
+									<p>이메일 : service@tryground.co.kr</p>
 								</div>
 								<div className={styles.sns_part}>
 									<h3>FOLLOW US</h3>

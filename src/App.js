@@ -17,8 +17,7 @@ import { useEffect, useState } from "react";
 import Auth from "./components/board/Auth";
 import Search from "./components/board/Search";
 
-function App() {
-  const [init, setInit] = useState(false)
+function App() {  
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [userObj, setUserObj] = useState(null);
 
@@ -30,8 +29,7 @@ function App() {
       } else {
         setIsLoggedIn(false);
       }
-      setInit(true);    
-      console.log(user);
+            
     });
   },[]);
 

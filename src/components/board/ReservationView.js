@@ -55,7 +55,7 @@ function GetData(reservationId, userObj) {
 			<div className={styles.post_wrap}>				
 
 				<div className={styles.page_descript}>
-					<p>아래의 예약정보를 확인하여주세요</p>
+					<p>아래 예약정보를 확인해 주세요</p>
 				</div>
 
 				<div className={styles.wrap_title}>
