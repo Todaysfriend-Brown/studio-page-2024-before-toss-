@@ -78,7 +78,10 @@ function SearchData() {
 			<CommonTableColumn>{item.confirm ? "확정" : "대기"}</CommonTableColumn>		
 			<CommonTableColumn>{item.createdAt}</CommonTableColumn>		
 			<CommonTableColumn>
-				{item.name}
+				{item.name.length > 10 
+					? (item.name.substr(0,9)+"*")
+					: (item.name)
+				}
 			</CommonTableColumn>			
 			
 		
@@ -120,16 +123,19 @@ function Search( ) {
 								<div className={styles.caution_mark}>!</div>
 								<h2 className={styles.secret_word}> 해당 이름의 예약자가 없습니다</h2>
 							</div>														
+
+							<button className={styles.back_button_02} onClick={() => navigate(-1)}>뒤로가기</button>
 							
 						</div>
 					) : (
-						<CommonTable headersName={[ 'No', '제목', '확정', '등록일', '작성자']}>							
-								{item}
-						</CommonTable>
-					)}
-
-					<button className={styles.back_button_02} onClick={() => navigate(-1)}>뒤로가기</button>
-					
+						<div>
+							<CommonTable headersName={[ 'No', '제목', '확정', '등록일', '작성자']}>							
+									{item}
+							</CommonTable>
+							<button className={styles.back_button_01} onClick={() => navigate(-1)}>뒤로가기</button>
+						</div>
+	
+					)}					
 					
 				</div>									
 				

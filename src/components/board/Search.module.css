@@ -65,6 +65,23 @@ font-family: noto-sans-cjk-kr, sans-serif;
 	font-size: 24px;
 }
 
+.back_button_01 {
+	display: block;
+	background: #f57933;
+	width: 100px;
+	height: 40px;
+	border-radius: 9px;
+	text-align: center;    
+	line-height: 40px;
+	font-size: 17px;
+	color: white;
+	font-family: noto-sans-cjk-kr, sans-serif;
+	border: none;
+	margin: auto;
+	cursor: pointer;
+	margin-top: 90px;
+}
+
 .back_button_02 {
 	display: block;
 	background: #f57933;
@@ -80,4 +97,72 @@ font-family: noto-sans-cjk-kr, sans-serif;
 	margin: auto;
 	cursor: pointer;
 	margin-top: 90px;
+}
+
+@media (max-width: 479px) {
+	
+	.container {
+		width: 88% !important;
+		margin: auto;
+	}
+
+	.page_title_part {
+		padding: 25vw 0 1vw;
+	}
+	
+	.page_title {
+		width: 38vw;
+    height: 8vw;
+    line-height: 7vw;
+    margin-bottom: 6vw;
+	}
+
+	.page_title h3 {
+		font-size: 4.3vw;
+	}
+
+	.page_descript p {
+		font-size: 3.3vw;
+		padding: 0 8%;
+	}
+
+	.board_wrap {
+		margin-bottom: 25vw;
+	}
+
+	.secret_line {
+		width: 300px;
+		height: 300px;
+		line-height: 300px;
+		border: 6px solid #f57933;
+	}
+
+	.caution_mark {
+		font-size: 108px;
+		height: 50%;
+		line-height: 200px;
+		width: 288px;
+	}
+
+	.secret_word {
+		width: 288px;
+		height: 148px;
+		line-height: 115px;
+		font-size: 16px;
+	}
+
+	.back_button_01 {
+		width: 17vw;
+    height: 30px;
+    line-height: 30px;
+    font-size: 13px;
+	}
+
+	.back_button_02 {
+		width: 17vw;
+    height: 30px;
+    line-height: 30px;
+    font-size: 13px;
+	}
+
 }

@@ -48,8 +48,11 @@
 .common-table-row > a {
 	color: black;
 	border-bottom: 1px solid #f1f1f1;
-	width: 100%;
+	width: 335%;
 	display: block;
+	z-index: 999;
+	position: relative;
+	max-width: 830px;
 }
 
 .common-table-row > a > .common-table-column {
@@ -59,4 +62,35 @@
 .common-table-row > a:hover {
 	cursor: pointer;
 	display: block;
+}
+
+@media (max-width: 479px) {
+
+	.common-table {
+		width: 100%;
+	}
+
+	.common-table-column {
+		font-size: 2.5vw;
+		text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+	}
+
+	.common-table-header-column {
+		font-size: 2.5vw;
+	}
+
+	.common-table-header-column:nth-child(2) {
+		width: 20%;
+	}
+
+	.common-table-header-column:nth-child(3) {
+		width: 12%;
+	}	
+
+	.common-table-header-column:nth-child(5) {
+		width: 18%;
+	}
+
 }

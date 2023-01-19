@@ -69,7 +69,16 @@ const Auth = () => {
 				setError("비밀번호가 올바르지 않습니다");
 			} if (errorCode === 'auth/user-not-found') {
 				setError("해당 이메일은 처음 인증이 필요합니다");
+			} if (errorCode === 'auth/weak-password') {
+				setError("비밀번호는 6글자 이상이어야 합니다.");
+			} if (errorCode === 'auth/network-request-failed') {
+				setError("네트워크 연결에 실패 하였습니다.");
 			} 
+
+			console.log(error.code);
+			
+
+			return ;
 		}		
   
 	}

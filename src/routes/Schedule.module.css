@@ -57,61 +57,22 @@
 .hall_reservation_btn {
 	margin: auto;
 	display: block;
-	width: 350px;
+	width: 270px;
 	height: 90px;
 	border: 2px solid rgba(0,0,0,0.6);
 	border-radius: 24px;
-	margin-right: 24px;
 	box-shadow: 0px 5px 10px rgba(0,0,0,0.16);	
 	padding: 19px 35px;
-}
-
-.hall_reservation_btn img {
-	float: left;
-	width: 47px;
-}
-
-.hall_reservation_btn p {
-	float: left;
 	font-size: 30px;
 	font-weight: 500;
-	width: 80%;	
 	text-align: center;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	color: rgba(0,0,0,0.8);
 }
 
-.reserve_total_btn {
-	margin: auto;
-}
-
-.room_reservation_btn {
-	float: left;
-	width: 438px;
-	height: 110px;
-	border: 2px solid rgba(0,0,0,0.6);
-	border-radius: 28px;	
-	box-shadow: 0px 5px 10px rgba(0,0,0,0.16);	
-	padding: 25px 35px;
-}
-
-.room_reservation_btn img {
-	float: left;
-}
-
-.room_reservation_btn p {
-	float: left;
-	font-size: 36px;
-	font-weight: 500;
-	width: 84%;
-	height: 58px;
-	text-align: center;
-	font-family: noto-sans-cjk-kr, sans-serif;
-	color: rgba(0,0,0,0.8);
-}
-
-.reserve_room_btn {
-	float: left;
+.hall_reservation_btn:hover {
+	border: 2px solid #f57933;
+	color: #f57933;
 }
 
 .reserve_detail_part {
@@ -172,14 +133,16 @@
 	}
 
 	.hall_reservation_btn {
-		width: 58vw;
-    height: 16vw;
-    border-radius: 18px;
-    padding: 4vw 5vw;
+		width: 34vw;
+    height: 12vw;
+    border-radius: 15px;
+    padding: 0;
     display: block;
     margin: auto;
     float: none;
     margin-bottom: 4vw;
+    font-size: 20px;
+    line-height: 11vw;
 	}
 
 	.hall_reservation_btn img {
@@ -187,24 +150,6 @@
 	}
 
 	.hall_reservation_btn p {
-		font-size: 5vw;
-	}
-
-	.room_reservation_btn {
-		width: 58vw;
-    height: 16vw;
-    border-radius: 18px;
-    padding: 4vw 5vw;    
-    display: block;
-    float: none;
-    margin: auto;
-	}
-
-	.room_reservation_btn img {
-		width: 7.5vw;
-	}
-
-	.room_reservation_btn p {
 		font-size: 5vw;
 	}
 

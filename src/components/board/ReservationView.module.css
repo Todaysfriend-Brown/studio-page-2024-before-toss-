@@ -101,7 +101,6 @@
 	box-sizing: border-box;
 }
 
-
 .detail_cont {
 	width: 76%;
 	height: 60px;
@@ -118,7 +117,7 @@
 	font-family: noto-sans-cjk-kr, sans-serif;
 }
 
-.delete_button {
+/* .delete_button {
 	display: block;
 	background: #f57933;
 	width: 100px;
@@ -133,7 +132,7 @@
 	border: none;
 	cursor: pointer;
 	margin-bottom: 70px;
-}
+} */
 
 .back_button {
 	display: block;
@@ -142,14 +141,14 @@
 	height: 40px;
 	border-radius: 9px;
 	text-align: center;
-	float: left;
+	margin: auto;
 	line-height: 40px;
 	font-size: 17px;
 	color: white;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	border: none;
 	cursor: pointer;
-	margin-bottom: 70px;
+	margin-bottom: 90px;
 }
 
 .secret_wrap {
@@ -174,7 +173,7 @@
 .caution_mark {
 	font-size: 180px;
 	color: #f57933;
-	width: 500px;
+	width: 488px;
 	height: 50%;
 	line-height: 340px;
 }
@@ -200,4 +199,127 @@
 	border: none;
 	margin: auto;
 	cursor: pointer;
+}
+
+@media (max-width: 479px) {
+	
+	.container {
+		width: 88% !important;
+		margin: auto;
+		height: fit-content;
+	}
+
+	.page_title_part {
+		padding: 25vw 0 1vw;
+	}
+
+	.page_title {
+		width: 60vw;
+    height: 8vw;
+    line-height: 7vw;
+    margin-bottom: 6vw;
+	}
+
+	.page_title h3 {
+		font-size: 4.3vw;
+	}
+
+	.post_wrap {
+		width: 100%;
+	}
+
+	.post_wrap .page_descript p {
+		font-size: 3.3vw;
+		padding: 0 8%;
+		margin-bottom: 40px;
+	}
+
+	.secret_line {
+		width: 300px;
+		height: 300px;
+		line-height: 300px;
+		border: 6px solid #f57933;
+	}
+
+	.caution_mark {
+		font-size: 108px;
+		height: 50%;
+		line-height: 200px;
+		width: 300px;
+	}
+
+	.secret_word {
+		width: 300px;
+		height: 148px;
+		line-height: 115px;
+		font-size: 21px;
+	}
+
+	.back_button_02 {
+		width: 17vw;
+    height: 30px;
+    line-height: 30px;
+    font-size: 13px;
+	}
+
+	.wrap_title {
+		height: 50px;
+		line-height: 50px;
+		font-size: 13px;
+	}
+
+	.post_wrap .detail_row {
+		height: 45px;
+		font-size: 13px;
+	}
+
+	.detail_sub {
+		width: 27%;
+		height: 45px;
+		line-height: 45px;
+	}
+
+	.detail_cont {
+		width: 73%;
+		height: 45px;
+		line-height: 45px;
+	}
+
+	.reserve_wrap > .detail_row:nth-child(6) > p {
+		width: 100%;
+	}
+
+	.detail_sub_cont {
+		font-size: 13px;
+		margin-bottom: 2vw;
+		padding-left: 6%;
+	}
+
+	.guest_wrap {
+		height: 155px;
+	}
+
+	.guest_wrap > .detail_sub {
+		width: 27% !important;
+	}
+
+	.guest_wrap > .detail_cont {
+		width: 73% !important;
+	}
+
+	/* .delete_button {
+		width: 17vw;
+		height: 30px;
+		line-height: 30px;
+		font-size: 13px;
+		margin-right: 3%;
+	} */
+
+	.back_button {
+		width: 17vw;
+		height: 30px;
+		line-height: 30px;
+		font-size: 13px;
+	}
+
 }

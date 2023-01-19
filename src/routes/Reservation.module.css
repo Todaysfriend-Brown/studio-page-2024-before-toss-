@@ -122,3 +122,76 @@
 	color: white;
 	font-family: noto-sans-cjk-kr, sans-serif;
 }
+
+.reserve_total_btn {
+	color: white;
+}
+
+@media (max-width: 479px) {
+	
+	.container {
+		width: 88% !important;
+		margin: auto;
+	}
+
+	.page_title_part {
+		padding: 25vw 0 16vw;
+	}
+
+	
+	.page_title {
+		width: 38vw;
+    height: 8vw;
+    line-height: 7vw;
+    margin-bottom: 6vw;
+	}
+
+	.page_title h3 {
+		font-size: 4.3vw;
+	}
+
+	.page_descript p {
+		font-size: 3.3vw;
+		padding: 0 8%;
+	}
+
+	.pagination {
+		margin-right: 10vw;
+	}
+	
+	.pagination a {
+		font-size: 1vw;
+	}
+	
+	.pagination__link__active a {
+		font-size: 1vw;
+	}
+
+	.write_button a {
+		float: none;
+    margin: auto;
+    margin-top: 10vw;
+    width: 17vw;
+    height: 30px;
+    line-height: 30px;
+    font-size: 13px;
+	}
+
+	.search_bar {
+		margin-top:9vw;
+	}
+
+	.search_writter {
+		width: 120px;
+		height: 20px;
+	}
+
+	.search_btn {
+		width: 25px;
+		height: 26px;
+		margin-left: 4px;
+		font-size: 13px;
+		line-height: 26px;
+	}
+
+}

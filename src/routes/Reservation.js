@@ -8,6 +8,7 @@ import { dbService } from '../firebase';
 import styles from './Reservation.module.css';
 import {collection, getDocs, orderBy, query} from "firebase/firestore";
 import ReactPaginate from 'react-paginate';
+import clsx from 'clsx';
 
 function BoardData( ) {
   const [posts, setPosts] = useState([]);
@@ -26,7 +27,6 @@ function BoardData( ) {
 	useEffect(()=>{
 			getPosts();		
 	}, []);
-
 
 	const item = (Object.values(posts)).map((item, index)=>(
 		
@@ -109,7 +109,7 @@ function Reservation( {userObj} ) {
 				
 				<div className={styles.board_wrap}>					
 					
-					<CommonTable headersName={['No', '제목', '확정', '등록일', '작성자']}>						
+					<CommonTable headersName={['No', '제목', '예약여부', '등록일', '작성자']}>						
 					 	{currentPageData}																
 					</CommonTable>
 				</div>	
@@ -133,17 +133,25 @@ function Reservation( {userObj} ) {
 				</Stack> */}
 	
 				<div className={styles.search_bar}>
-					<form onSubmit={handleSubmit}>
+					<form onSubmit={handleSubmit} autoComplete="off">
 						<input className={styles.search_writter} onChange={(e) => setSearch(e.target.value)} id="search" type="text" defaultValue={seacrh} required placeholder='업체명(이름)..'></input>
 						<input className={styles.search_btn} type="submit" value="검색"></input>
 					</form>
 				</div>
 
-				<div className={styles.write_button}>
+				<div className={clsx(styles.write_button, styles.reserve_total_btn)}>
 					<a href="/reservation/write" >예약신청</a>
 				</div>
 				
     </div>
+
+		{/* 전환페이지 설정 script */}
+		<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script> 
+		<script type="text/javascript"> 
+			var _nasa={};
+			if(window.wcs) _nasa["cnv"] = wcs.cnv("1","10"); 
+		</script> 
+
 
 		</>
 	);

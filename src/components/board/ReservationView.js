@@ -13,9 +13,10 @@ function GetData(reservationId, userObj) {
 	const getPosts = async() =>{
 
 		const q = query(collection(dbService, 'posts'), where("creatorId", "==", userObj.uid));
-
 		const dbposts = await getDocs(q);
+		console.log(dbposts);
 		dbposts.forEach(document => {
+				console.log("1")
 				const postObject = {
 					...document.data(),
 					id: document.id,					
@@ -23,15 +24,22 @@ function GetData(reservationId, userObj) {
 				console.log(document.data());
 				if ( userObj.uid === postObject.creatorId && reservationId === document.id) {
 						setPosts(postObject);
-						setPermit(true);						
+						setPermit(true);							
 				} else {
 					
 				}
+				console.log(postObject.creatorId);
+				console.log(document.id)
 			}
 		);
+
 	};
 
 	console.log(userObj.email)
+	console.log(permit);
+	console.log(userObj.uid)
+	console.log(reservationId)
+	
 
 	const onDeleteClick = async () => {
 		const ok = window.confirm("게시물을 삭제해도 괜찮으십니까?");
@@ -120,7 +128,7 @@ function GetData(reservationId, userObj) {
 						</div>						
 																					
 				</div>	
-				<button className={styles.delete_button} onClick={onDeleteClick}>삭제</button>
+				{/* <button className={styles.delete_button} onClick={onDeleteClick}>삭제</button> */}
 				<button className={styles.back_button} onClick={() => navigate(-1)}>뒤로가기</button>
 			</div>
 		:

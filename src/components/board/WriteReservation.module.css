@@ -153,6 +153,7 @@ font-family: noto-sans-cjk-kr, sans-serif;
 	font-size: 17px;
 	color: white;
 	font-family: noto-sans-cjk-kr, sans-serif;
+	cursor: pointer;
 }
 
 .write_button input[type=submit] {
@@ -161,8 +162,12 @@ font-family: noto-sans-cjk-kr, sans-serif;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	color: white;
 	background-color: #f57933;
-	font-size: 17px;
-	letter-spacing: 5px;
+	font-size: 17px;	
+	cursor: pointer;
+}
+
+.reserve_finish_btn {
+	color: white;
 }
 
 .back_button {
@@ -177,6 +182,7 @@ font-family: noto-sans-cjk-kr, sans-serif;
 	font-size: 17px;
 	color: white;
 	font-family: noto-sans-cjk-kr, sans-serif;
+	cursor: pointer;
 }
 
 .back_button > button {
@@ -186,5 +192,106 @@ font-family: noto-sans-cjk-kr, sans-serif;
 	color: white;
 	background-color: #f57933;
 	font-size: 17px;
+	cursor: pointer;
+}
+
+@media (max-width: 479px) {
 	
+	.container {
+		width: 88% !important;
+		margin: auto;
+		height: 355vw;
+	}
+
+	.page_title_part {
+		padding: 25vw 0 10vw;
+	}
+
+	
+	.page_title {
+		width: 38vw;
+    height: 8vw;
+    line-height: 8vw;
+    margin-bottom: 6vw;
+	}
+
+	.page_title h3 {
+		font-size: 4.3vw;
+	}
+
+	.page_descript p {
+		font-size: 3.3vw;
+		padding: 0 8%;
+	}
+
+	.guide_part {
+		width: 100%;
+		padding: 4%;
+		border-radius: 12px;
+	}
+
+	.guide_part p {
+		font-size: 12px;
+	}
+
+	.form_wrap {
+		width: 100%;
+	}
+
+	.form_wrap .input_row {
+		margin-bottom: 6vw;
+		font-size: 13px;
+	}
+
+	.input_row:nth-child(4) > .input_cont {
+		width: 35%;
+	}
+
+	.input_row:nth-child(7) > .input_cont {
+		width: 30%;
+	}
+	
+	.input_row:nth-child(8) > .input_cont {
+		width: 55% !important;
+	}
+
+	.input_row:nth-child(8) {
+		margin-bottom: 46px !important;	
+	}
+
+	.input_sub {
+		width: 23%;
+	}
+
+	.input_cont {
+		width: 26%;
+	}
+
+	.input_detail {
+		margin-left: 2%;
+		font-size: 11px;
+		margin-top: 12px;
+	}
+
+	.write_button {
+		width: 17vw;
+    height: 30px;
+    line-height: 27px;
+	}
+
+	.write_button input[type=submit] {
+		border-radius: 9px;
+		font-size: 13px;
+	}
+
+	.back_button {
+		width: 17vw;
+    height: 30px;
+    line-height: 27px;
+	}
+
+	.back_button > button {
+		font-size: 13px;
+	}
+
 }
