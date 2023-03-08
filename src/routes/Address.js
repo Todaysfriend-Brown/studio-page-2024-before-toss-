@@ -20,7 +20,9 @@ function Address() {
 				</div>
 
 				<div className={styles.map_wrapper}>
+					<a href="https://naver.me/xAtWIxJ9" target="_blank" rel="noopener noreferrer">
            <NaverAPIMap></NaverAPIMap>
+					</a>
         </div>
 				<div className={styles.m_map_wrapper}>
 					 <MobileNaverAPIMap></MobileNaverAPIMap>

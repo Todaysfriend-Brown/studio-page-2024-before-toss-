@@ -1,7 +1,7 @@
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
-
+//import { getMessaging, getToken } from "firebase/messaging";
 
 const firebaseConfig = {
 	apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
@@ -21,4 +21,30 @@ export const firebaseInstance = getAuth();
 export const dbService = getFirestore(app);
 
 export const authService = getAuth();
+
+// const messaging = getMessaging(app);
+
+// getToken(messaging, {vapidKey: "BAb5F5v6iAHToGnf2ABPxv_gpUUFhtq5BW7qHfENSFqhwH0ShOhlSDO2CBO_Bmd-nFnPzoY0TgNfOPRKty_hzcg"})
+// 	.then((currentToken)=> {
+// 		if (currentToken) {
+// 			console.log('currentToken : ', currentToken);
+// 		} else {
+// 			console.log('Can not get Token');
+// 		}
+// 	})
+
+
+
+// 	function requestPermission() {
+// 		console.log('Requesting permission...');
+// 		Notification.requestPermission().then((permission) => {
+// 			if (permission === 'granted') {
+// 				console.log('Notification permission granted.');
+// 			} else {
+// 				console.log('Do not have permission');
+// 			}
+// 		})
+// 	}
+
+// 	requestPermission();
 

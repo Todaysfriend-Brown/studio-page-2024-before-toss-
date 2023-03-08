@@ -1,6 +1,5 @@
 import NavbarWhite from '../components/structure/NavbarWhite';
 import styles from './Schedule.module.css';
-import clsx from 'clsx';
 import Calendar from '../components/Calendar';
 
 function Schedule() {
@@ -26,7 +25,7 @@ function Schedule() {
 				</div>
 
 				<div className={styles.reserve_button_part}>
-					<a href="/reservation" className={styles.hall_reservation_btn}>						
+					<a href="/reservation" className={styles.go_reservation_btn}>						
 						예약하기
 					</a>
 				

@@ -54,7 +54,7 @@
 	margin-bottom: 90px;
 }
 
-.hall_reservation_btn {
+.go_reservation_btn {
 	margin: auto;
 	display: block;
 	width: 270px;
@@ -70,7 +70,7 @@
 	color: rgba(0,0,0,0.8);
 }
 
-.hall_reservation_btn:hover {
+.go_reservation_btn:hover {
 	border: 2px solid #f57933;
 	color: #f57933;
 }
@@ -132,7 +132,7 @@
 		margin-top: 15vw;
 	}
 
-	.hall_reservation_btn {
+	.go_reservation_btn {
 		width: 34vw;
     height: 12vw;
     border-radius: 15px;
@@ -145,11 +145,11 @@
     line-height: 11vw;
 	}
 
-	.hall_reservation_btn img {
+	.go_reservation_btn img {
 		width: 7.5vw;
 	}
 
-	.hall_reservation_btn p {
+	.go_reservation_btn p {
 		font-size: 5vw;
 	}
 

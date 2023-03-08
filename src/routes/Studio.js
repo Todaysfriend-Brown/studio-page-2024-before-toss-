@@ -12,7 +12,7 @@ function Studio() {
 					<div className={styles.page_title}>
 						<h2>전체대관(30평) <b>1시간 39,000원</b></h2>
 						<p className={styles.page_title_event}>
-							* 정기 사용 <b>최대 20% 할인</b> (별도 문의) *
+							* <b>정기 멤버쉽 할인 상품</b> 하단 참고 *
 						</p>
 					</div>
 					<div className={styles.page_detail}>
@@ -121,6 +121,12 @@ function Studio() {
 							<img src='img/room-space-02.png' alt='room-space-02'></img>						
 						</div>
 					</div>	
+				</div>
+
+				<div className={styles.membership_part}>
+					<div className={styles.membership_img}>
+						<img src="img/membership-cost.png" alt='membership-cost'></img>
+					</div>
 				</div>
 
 				<div className={styles.reserve_button_part}>

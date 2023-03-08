@@ -143,14 +143,9 @@ font-family: noto-sans-cjk-kr, sans-serif;
 
 .write_button {
 	display: block;
-	background: #f57933;
-	width: 100px;
-	height: 40px;
-	border-radius: 9px;
 	text-align: center;
 	float: right;
 	line-height: 40px;
-	font-size: 17px;
 	color: white;
 	font-family: noto-sans-cjk-kr, sans-serif;
 	cursor: pointer;
@@ -164,6 +159,9 @@ font-family: noto-sans-cjk-kr, sans-serif;
 	background-color: #f57933;
 	font-size: 17px;	
 	cursor: pointer;
+	width: 100px;
+	height: 40px;
+	border-radius: 9px;
 }
 
 .reserve_finish_btn {
@@ -273,13 +271,10 @@ font-family: noto-sans-cjk-kr, sans-serif;
 		margin-top: 12px;
 	}
 
-	.write_button {
+	.write_button input[type=submit] {
 		width: 17vw;
     height: 30px;
     line-height: 27px;
-	}
-
-	.write_button input[type=submit] {
 		border-radius: 9px;
 		font-size: 13px;
 	}

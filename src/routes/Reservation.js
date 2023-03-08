@@ -8,7 +8,6 @@ import { dbService } from '../firebase';
 import styles from './Reservation.module.css';
 import {collection, getDocs, orderBy, query} from "firebase/firestore";
 import ReactPaginate from 'react-paginate';
-import clsx from 'clsx';
 
 function BoardData( ) {
   const [posts, setPosts] = useState([]);
@@ -40,9 +39,9 @@ function BoardData( ) {
 						<CommonTableColumn>예약합니다{item.title}</CommonTableColumn>
 					</Link>		
 				
-					<CommonTableColumn>{item.confirm ? "확정" : "대기"}</CommonTableColumn>		
+					<CommonTableColumn className={styles.confirm}>{item.confirm ? "확정" : "대기"}</CommonTableColumn>		
 
-					<CommonTableColumn>{item.createdAt}</CommonTableColumn>		
+					<CommonTableColumn className={styles.createdTime}>{item.createdAt}</CommonTableColumn>		
 				
 				
 					<CommonTableColumn>				
@@ -61,6 +60,27 @@ function BoardData( ) {
 }
 
 function Reservation( {userObj} ) {
+
+	useEffect(() => {
+		const src = document.createElement("script");
+		src.type = "text/javascript";    
+    src.src= '//wcs.naver.net/wcslog.js'
+    document.head.appendChild(src);
+
+    const script = document.createElement("script");
+    script.innerHTML = `         
+				if (!wcs_add) var wcs_add={};
+				wcs_add["wa"] = "s_43745e953a43";
+				var _nasa={};
+				if (window.wcs) {
+					_nasa["cnv"] = wcs.cnv("5","1");
+					wcs_do(_nasa); 
+				}
+   	`;
+    script.type = "text/javascript";
+    script.async = "async";
+    document.head.appendChild(script);
+  }, []);
 
 	const navigate = useNavigate();
 	
@@ -139,19 +159,15 @@ function Reservation( {userObj} ) {
 					</form>
 				</div>
 
-				<div className={clsx(styles.write_button, styles.reserve_total_btn)}>
-					<a href="/reservation/write" >예약신청</a>
+				<div className={styles.naver_button}>
+					<a className={styles.naver_reserve_btn} href="https://booking.naver.com/booking/10/bizes/317191/items/3321741" target="_blank" rel="noopener noreferrer"><img src='/img/naver-icon-wh.png' alt='naver-icon'/>네이버 예약</a>
+				</div>
+
+				<div className={styles.write_button}>
+					<a className={styles.reserve_total_btn} href="/reservation/write" >예약신청</a>
 				</div>
 				
     </div>
-
-		{/* 전환페이지 설정 script */}
-		<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script> 
-		<script type="text/javascript"> 
-			var _nasa={};
-			if(window.wcs) _nasa["cnv"] = wcs.cnv("1","10"); 
-		</script> 
-
 
 		</>
 	);

@@ -10,7 +10,7 @@ import ScrollToTop from "./components/ScrollToTop";
 import Schedule from "./routes/Schedule";
 import WriteReservation from "./components/board/WriteReservation";
 import ReservationView from "./components/board/ReservationView";
-import EditReservation from "./components/board/EditReservation";
+import Gallery from './routes/Gallery'
 import { authService } from "./firebase";
 
 import { useEffect, useState } from "react";
@@ -36,7 +36,7 @@ function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <Routes>            
+      <Routes forceRefresh>            
         <Route path="/" element={<Home />} ></Route>              
         <Route path="/studio" element={<Studio />} ></Route>      
         <Route path="/studioroom" element={<StudioRoom />} ></Route>      
@@ -45,15 +45,14 @@ function App() {
         <Route path="/address" element={<Address />} ></Route>     
         <Route path="/reservation" element={<Reservation userObj={userObj} />}  ></Route> 
         <Route path="/search" element={<Search />}  ></Route> 
+        <Route path="/gallery" element={<Gallery />}  ></Route> 
 
         { userObj ? (
             <Route path="/reservation/:reservationId" element={<ReservationView userObj={userObj} />}  ></Route> 
           ) : (
             <Route path="/reservation/:reservationId" element={<Auth />} ></Route>             
           )
-        }
-
-        <Route path="/reservation/:reservationId/edit" element={<EditReservation userObj={userObj} />}  ></Route>    
+        }        
         
         { isLoggedIn ? (
           <Route path="/reservation/write" element={<WriteReservation userObj={userObj} />} ></Route>             

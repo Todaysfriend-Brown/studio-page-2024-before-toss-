@@ -53,6 +53,11 @@ function Navbar() {
                         </NavLink>
                     </li>
                     <li className='nav-item'>
+                        <NavLink to='/gallery' className='nav-links' activeclassname='is-active' onClick = {closeMobileMenu}>
+                            GALLERY
+                        </NavLink>
+                    </li>
+                    <li className='nav-item'>
                         <NavLink to='/reservation' className='nav-links' activeclassname='is-active'onClick = {closeMobileMenu}>
                             RESERVATION  
                         </NavLink>
@@ -90,6 +95,12 @@ function Navbar() {
                                 EQUIPMENT
                             </NavLink>
                         </li>
+                        <li className='m-nav-item'>
+                            <NavLink to='/gallery' className='m-nav-links' activeclassname='is-active' onClick = {closeMobileMenu}>
+                                GALLERY
+                            </NavLink>
+                        </li>
+                        
                         <li className='m-nav-item'>
                             <NavLink to='/reservation' className='m-nav-links' activeclassname='is-active'>
                                 RESERVATION

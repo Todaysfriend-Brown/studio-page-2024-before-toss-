@@ -132,6 +132,17 @@
 	width: 100%;
 }
 
+.membership_part {
+	width: 100%;
+	margin: auto;
+	margin-bottom: 60px;
+	margin-top: 150px;
+}
+
+.membership_img > img {
+	width: 100%;
+}
+
 .reserve_button_part {
 	width: 100%;
 	height: 170px;
@@ -150,6 +161,12 @@
 	padding: 19px 35px;
 	display: block;
 	margin: auto;
+	color: rgba(0,0,0,0.8);
+}
+
+.hall_reservation_btn:hover {
+	border:2px solid #F57933;
+	color: #F57933 !important;
 }
 
 .hall_reservation_btn img {
@@ -164,7 +181,6 @@
 	height: 58px;
 	text-align: center;
 	font-family: noto-sans-cjk-kr, sans-serif;
-	color: rgba(0,0,0,0.8);
 }
 
 .total_total_btn {
@@ -264,6 +280,10 @@
 
 	.space_img:last-child {
 		margin-bottom: 13vw;
+	}
+
+	.membership_part {
+		margin-top: 16vw;
 	}
 
 	.reserve_button_part {

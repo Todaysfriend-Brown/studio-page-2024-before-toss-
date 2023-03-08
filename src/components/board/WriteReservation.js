@@ -5,7 +5,6 @@ import {collection, addDoc} from "firebase/firestore"
 import NavbarWhite from '../structure/NavbarWhite';
 import styles from './WriteReservation.module.css';
 import moment from 'moment';
-import clsx from 'clsx';
 
 function WriteReservation( {userObj} ) {
 
@@ -41,9 +40,10 @@ function WriteReservation( {userObj} ) {
 			userEmail : userObj.email
 		})	
     
+		
 		navigate('/reservation');
 	}
-	
+
 	const onChange = (e) => {
 		const {id , value} = e.target;
 		if(id === "title"){			
@@ -154,8 +154,8 @@ function WriteReservation( {userObj} ) {
 							<button onClick={() => navigate(-1)}>뒤로가기</button>
 						</div>
 
-						<div className={clsx(styles.write_button, styles.reserve_finish_btn)}>
-							<input type='submit' value="예약신청"></input>
+						<div className={styles.write_button}>
+							<input className={styles.reserve_finish_btn} type='submit' value="예약신청"></input>
 						</div>
 
 					</form>

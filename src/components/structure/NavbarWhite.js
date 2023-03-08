@@ -34,9 +34,9 @@ function NavbarWhite() {
                 </div>
                 <ul className="nav-menu-white">
                     <li className='nav-item-white'>
-                        <NavLink to='/studio' className='nav-links-white' activeclassname='is-active'>
+                        <Link to='/studio' className='nav-links-white' activeclassname='is-active'>
                             STUDIO
-                        </NavLink>
+                        </Link>
                         {/* <div to="/studio" className='nav-links-white'>STUDIO</div>
                         <ul className="nav-re-white">
 							<li className="nav-re-item-white">
@@ -50,6 +50,11 @@ function NavbarWhite() {
                     <li className='nav-item-white'>
                         <NavLink to='/equipment' className='nav-links-white' activeclassname='is-active'>
                             EQUIPMENT
+                        </NavLink>
+                    </li>
+                    <li className='nav-item-white'>
+                        <NavLink to='/gallery' className='nav-links-white' activeclassname='is-active'>
+                            GALLERY
                         </NavLink>
                     </li>
                      <li className='nav-item-white'>
@@ -89,6 +94,11 @@ function NavbarWhite() {
                         <li className='m-nav-item'>
                             <NavLink to='/equipment' className='m-nav-links' activeclassname='is-active' onClick = {closeMobileMenu}>
                                 EQUIPMENT
+                            </NavLink>
+                        </li>
+                        <li className='m-nav-item'>
+                            <NavLink to='/gallery' className='m-nav-links' activeclassname='is-active' onClick = {closeMobileMenu}>
+                                GALLERY
                             </NavLink>
                         </li>
                         <li className='m-nav-item'>

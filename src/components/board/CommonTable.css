@@ -45,6 +45,11 @@
 	border-bottom: 1px solid #f1f1f1;
 }
 
+.common-table-column .confirm,
+.common-table-column .createdTime {
+	color: black !important;
+}
+
 .common-table-row > a {
 	color: black;
 	border-bottom: 1px solid #f1f1f1;
