@@ -10,7 +10,7 @@ import ScrollToTop from "./components/ScrollToTop";
 import Schedule from "./routes/Schedule";
 import WriteReservation from "./components/board/WriteReservation";
 import ReservationView from "./components/board/ReservationView";
-import Gallery from './routes/Gallery'
+import GalleryPart from './routes/GalleryPart'
 import { authService } from "./firebase";
 
 import { useEffect, useState } from "react";
@@ -45,7 +45,7 @@ function App() {
         <Route path="/address" element={<Address />} ></Route>     
         <Route path="/reservation" element={<Reservation userObj={userObj} />}  ></Route> 
         <Route path="/search" element={<Search />}  ></Route> 
-        <Route path="/gallery" element={<Gallery />}  ></Route> 
+        <Route path="/gallery" element={<GalleryPart />}  ></Route> 
 
         { userObj ? (
             <Route path="/reservation/:reservationId" element={<ReservationView userObj={userObj} />}  ></Route> 
