@@ -29,8 +29,8 @@ function Address() {
 				</div>
 
 				<div className={styles.parking_part}>
-					<p>주차 : 건물 옆 경사면 주차장 or 건물 뒤 주차장 (최대 2대) </p>
-					<p>주차 2대가 넘을 경우 추가차량은 <span className={styles.line_change}>도보 5분 거리 낙성대 제2공영주차장을 이용해주세요</span> </p>
+					<p>주차 : 건물 옆 경사면 주차장 or 건물 뒤 주차장 (1대) </p>
+					<p>주차 1대가 넘을 경우 추가차량은 <span className={styles.line_change}>도보 5분 거리 낙성대 제2공영주차장을 이용해주세요</span> </p>
 				
 				</div>
 							

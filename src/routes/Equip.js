@@ -74,10 +74,10 @@ function Equip() {
                 <h3>01</h3>
               </div>
               <div className={styles.page_detail_back}>
-                <p>카메라 (최대 3개 대여 가능) 각 15,000원</p>
+                <p>카메라 (최대 2개 대여 가능) 각 15,000원</p>
               </div>
 							<div className={styles.page_detail_bottom}>
-                <p>ㆍSONY A6500, EOS M6 Mark2, Sony Rx100 Mark5</p>								
+                <p>ㆍSONY A6500, EOS M6 Mark2</p>								
               </div>
             </div> 
             <div className={styles.page_detail_line}>

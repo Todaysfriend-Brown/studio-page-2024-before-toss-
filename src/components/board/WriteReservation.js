@@ -11,10 +11,10 @@ function WriteReservation( {userObj} ) {
 	const navigate = useNavigate();
 
 	const [ title, setTitle] = useState("");
-	const [ date, setDate] = useState("");
+	const [ ReservationDate, setReservationDate] = useState("");
 	const [ time, setTime] = useState("");
 	const [ name, setName] = useState("");
-	const [ count, setCount] = useState("");
+	const [ people, setPeople] = useState("");
 	const [ phoneNumuber, setPhoneNumber] = useState("");
 	const [ post, setPost] = useState("");
 	const [ parking, setParking] = useState("");
@@ -26,10 +26,10 @@ function WriteReservation( {userObj} ) {
 		event.preventDefault();	
 		await addDoc(collection(dbService, "posts"), {
 			title,
-      date,
+      		ReservationDate,
 			time,
 			name,
-			count,
+			people,
 			phoneNumuber,
 			parking,
 			option,
@@ -46,11 +46,11 @@ function WriteReservation( {userObj} ) {
 
 	const onChange = (e) => {
 		const {id , value} = e.target;
-		if(id === "title"){			
+		if(id === "title"){		
 			setTitle('예약합니다');
 		}
-		if(id === "date"){
-			setDate(value);
+		if(id === "ReservationDate"){
+			setReservationDate(value);
 		}
 		if(id === "time"){
 			setTime(value);
@@ -58,8 +58,8 @@ function WriteReservation( {userObj} ) {
 		if(id === "name"){
 				setName(value);
 		}
-		if(id === "count"){
-				setCount(value);
+		if(id === "people"){
+				setPeople(value);
 		}
 		if(id === "phone-number"){
 				setPhoneNumber(value);
@@ -108,7 +108,7 @@ function WriteReservation( {userObj} ) {
 						
 						<div className={styles.input_row}> 
 							<p className={styles.input_sub}>예약날짜</p>
-							<input className={styles.input_cont} type="date" id="date" onChange = {(e) => onChange(e)} required placeholder='ex. 2022/10/11' defaultValue={date}></input>
+							<input className={styles.input_cont} type="date" id="ReservationDate" onChange = {(e) => onChange(e)}  required placeholder='ex. 2022/10/11' defaultValue={ReservationDate}></input>
 						</div>
 
 						<div className={styles.input_row}> 
@@ -124,14 +124,14 @@ function WriteReservation( {userObj} ) {
 
 						<div className={styles.input_row}> 
 							<p className={styles.input_sub}>인원</p>
-							<input className={styles.input_cont} onChange = {(e) => onChange(e)} type="number" placeholder='ex. 6명' required id="count" defaultValue={count}></input>
+							<input className={styles.input_cont} onChange = {(e) => onChange(e)} type="number" placeholder='ex. 6명' required id="people" defaultValue={people}></input>
 							<p className={styles.input_detail}>*기본 인원은 5명으로, 추가 인원 1인 1시간에 5,000원 추가요금이 발생합니다.</p>
 						</div>
 
 						<div className={styles.input_row}> 
 							<p className={styles.input_sub}>주차여부</p>
 							<input className={styles.input_cont} onChange = {(e) => onChange(e)} type="number" placeholder='ex. 2대' required id="parking" defaultValue={parking}></input>
-							<p className={styles.input_detail}>*주차는 2대까지 가능하며, 3대 이상 시 공영주차장을 이용해 주셔야 합니다.</p>
+							<p className={styles.input_detail}>*주차는 1대까지 가능하며, 2대 이상 시 공영주차장을 이용해 주셔야 합니다.</p>
 						</div>
 
 						<div className={styles.input_row}> 

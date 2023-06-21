@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import {
-  createUserWithEmailAndPassword,
-  signInWithEmailAndPassword,
+  	createUserWithEmailAndPassword,
+  	signInWithEmailAndPassword,
 	signInWithPopup,
 	GoogleAuthProvider,
 	getAuth
@@ -12,10 +12,10 @@ import styles from './Auth.module.css';
 const Auth = () => {
 	const [email, setEmail] = useState("");
 	const [password, setPassword] = useState("");
-  const [newAccount, setNewAccount] = useState(true);
+	const [newAccount, setNewAccount] = useState(true);
 	const [error, setError] = useState("");
 
-  const onChange = (event) => {
+	const onChange = (event) => {
 		const {target : {name, value}} = event;
 		if (name === "email") {
 			setEmail(value);
@@ -41,26 +41,26 @@ const Auth = () => {
 		event.preventDefault();
 	
 		try {
-      let data;
-			const auth = getAuth();
-			console.log(newAccount);
-      if (newAccount) {
-        data = await createUserWithEmailAndPassword(
-          auth,
-					email,
-          password
-        );
+		let data;
+				const auth = getAuth();
 				console.log(newAccount);
-      } else {
-        data = await signInWithEmailAndPassword(
-					auth, 
-					email, 
-					password
-				);
-				console.log(newAccount);
-      }
-      console.log(data);
-    } catch (error) {
+		if (newAccount) {
+			data = await createUserWithEmailAndPassword(
+			auth,
+						email,
+			password
+			);
+					console.log(newAccount);
+		} else {
+			data = await signInWithEmailAndPassword(
+						auth, 
+						email, 
+						password
+					);
+					console.log(newAccount);
+		}
+		console.log(data);
+		} catch (error) {
 			var errorCode = error.code;
 			
 			if (errorCode === 'auth/email-already-in-use') {
@@ -76,11 +76,8 @@ const Auth = () => {
 			} 
 
 			console.log(error.code);
-			
-
 			return ;
 		}		
-  
 	}
 
 	const toggleAccount = () => setNewAccount((prev)=> !prev);
@@ -101,7 +98,7 @@ const Auth = () => {
 					<div className={styles.authwrap}>
 						<div className={styles.authBox}>
 							<form className={styles.writeBox} onSubmit={onSubmit}>
-								<input type="text" name="email" placeholder="E-mail" value={email} onChange={onChange} required onfocus=""  nblur="this.placeholder='E-mail'" />
+								<input type="text" name="email" placeholder="E-mail" value={email} onChange={onChange} required  nblur="this.placeholder='E-mail'" />
 								<input type="password" name="password" placeholder="Password" value={password} onChange={onChange} required />
 								<div className={styles.errors}>{error}</div>
 								<input type="submit" value={ newAccount ? "처음 방문이에요" : "기존 인증하기"} />						

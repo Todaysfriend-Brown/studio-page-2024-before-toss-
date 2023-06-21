@@ -33,13 +33,7 @@ function GetData(reservationId, userObj) {
 			}
 		);
 
-	};
-
-	console.log(userObj.email)
-	console.log(permit);
-	console.log(userObj.uid)
-	console.log(reservationId)
-	
+	};	
 
 	const onDeleteClick = async () => {
 		const ok = window.confirm("게시물을 삭제해도 괜찮으십니까?");
@@ -74,7 +68,7 @@ function GetData(reservationId, userObj) {
 
 						<div className={styles.detail_row}> 
 							<p className={styles.detail_sub}>예약날짜</p>
-							<p className={styles.detail_cont}>{ posts.date }</p>
+							<p className={styles.detail_cont}>{ posts.ReservationDate }</p>
 						</div>	
 
 						<div className={styles.detail_row}> 
@@ -84,7 +78,7 @@ function GetData(reservationId, userObj) {
 				
 						<div className={styles.detail_row}> 
 							<p className={styles.detail_sub}>예약인원</p>
-							<p className={styles.detail_cont}>{ posts.count + "명"}</p>
+							<p className={styles.detail_cont}>{ posts.people + "명"}</p>
 						</div>	
 
 						<div className={styles.detail_row}> 

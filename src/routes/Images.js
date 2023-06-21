@@ -200,5 +200,12 @@ export const images: CustomImage[] = [
     width: 280,
     height: 160,
     caption: "유튜브 한국상담심리학회 - https://youtu.be/JtV-4nYfB6c"  
+  },
+  {
+    src:"./img/gallery-image-29.jpg",
+    original:"./img/gallery-image-29.jpg",
+    width: 280,
+    height: 160,
+    caption: "유튜브 와푸밸 - https://youtu.be/xOVaqcjbp6k"  
   }
 ];

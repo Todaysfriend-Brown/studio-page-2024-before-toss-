@@ -71,7 +71,7 @@ function GalleryPart() {
 				</div>
 
 				<div className={styles.reserve_button_part}>
-					<a href="/schedule" className={clsx(styles.hall_reservation_btn, styles.total_total_btn)}>
+					<a href="/reservation" className={clsx(styles.hall_reservation_btn, styles.total_total_btn)}>
 						{/* <img src="img/naver-icon.png" alt='naver-icon' /> */}
 						<p>예약하기</p>
 					</a>
