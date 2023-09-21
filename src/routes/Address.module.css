@@ -33,9 +33,9 @@
 	display: block;
 }
 
-.m_map_wrapper {
+/* .m_map_wrapper {
 	display: none;
-}
+} */
 
 .parking_part {
 	width: 100%;
@@ -74,12 +74,8 @@
 	.address_descript p {
 		font-size: 3.7vw;
 	}
-
-	.map_wrapper {
-		display: none;
-	}
 	
-	.m_map_wrapper {
+	.map_wrapper {
 		display: block;
 		width: 100%;
 		margin: auto;

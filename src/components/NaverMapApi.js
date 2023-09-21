@@ -1,32 +1,35 @@
 import React from "react";
-import { RenderAfterNavermapsLoaded, NaverMap, Marker } from "react-naver-maps";
+import { NavermapsProvider } from 'react-naver-maps';
+import { Container as MapDiv, Marker, NaverMap, useNavermaps } from 'react-naver-maps'
+
+
 
 export const NaverAPIMap = (props) => {
 
-	const navermaps = window.naver.maps;
+  const navermaps = useNavermaps()
 
   return (
-		<NaverMap 
-      id={"map"}
-      style={{
-        width: '100%',
-        height: '375px',
-      }}
-      defaultCenter={new navermaps.LatLng(37.475426, 126.961626)}
-      defaultZoom={17}
-    >
-      <Marker 
-        position={new navermaps.LatLng(37.475426, 126.961626)}
-				
-      />
-    </NaverMap>    
+      <NavermapsProvider
+        clientId={'ty08pkwidx'}
+      >
+        <MapDiv 
+          style={{
+            width: '100%',
+            height: '60vw',
+            maxHeight: '375px'
+        }}>
+          <NaverMap
+            defaultCenter={new navermaps.LatLng(37.475426, 126.961626)}
+            defaultZoom={16}
+          >
+            <Marker
+              defaultPosition={new navermaps.LatLng(37.475426, 126.961626)}
+            />
+          </NaverMap>
+        </MapDiv>  
+      </NavermapsProvider>
   );
 };
 
-<RenderAfterNavermapsLoaded
-  clientId={"ty08pkwidx"}
->
-  <NaverAPIMap />
-</RenderAfterNavermapsLoaded>
 
 export default NaverAPIMap;

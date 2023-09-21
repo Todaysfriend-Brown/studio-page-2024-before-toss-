@@ -42,7 +42,7 @@
 }
 
 .images {
-	width: 280px;
+	width: 280px !important;
 	height: 160px;
 	background-color: #F57933;
 	border-radius: 15px;
@@ -51,8 +51,9 @@
 	margin-bottom: 28px;
 }
 
-#ReactGridGallery > .ReactGridGallery_tile-viewport {
+.ReactGridGallery_tile-viewport {
 	border-radius: 10px !important;
+	width: 291px !important;
 }
 
 .reserve_button_part {

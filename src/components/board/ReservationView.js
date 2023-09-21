@@ -3,20 +3,27 @@ import { dbService } from '../../firebase';
 import NavbarWhite from '../structure/NavbarWhite';
 import styles from './ReservationView.module.css';
 import { useParams, useNavigate } from 'react-router-dom';
-import {collection, getDocs, query, where, doc, deleteDoc} from "firebase/firestore"
+import {collection, getDocs, query, where } from "firebase/firestore"
 
 function GetData(reservationId, userObj) {
   const navigate = useNavigate();
 	const [posts, setPosts] = useState([]);
 	const [permit, setPermit] = useState(false);
 
+	// 요일 표시하기
+	const reserveDate =new Date(posts.ReservationDate);
+
+	var week = ['일','월','화','수','목','금','토'];
+	var dayOfWeek = week[reserveDate.getDay()];
+	//
+	
+
 	const getPosts = async() =>{
 
 		const q = query(collection(dbService, 'posts'), where("creatorId", "==", userObj.uid));
 		const dbposts = await getDocs(q);
 		console.log(dbposts);
-		dbposts.forEach(document => {
-				console.log("1")
+		dbposts.forEach(document => {				
 				const postObject = {
 					...document.data(),
 					id: document.id,					
@@ -35,13 +42,13 @@ function GetData(reservationId, userObj) {
 
 	};	
 
-	const onDeleteClick = async () => {
-		const ok = window.confirm("게시물을 삭제해도 괜찮으십니까?");
-		if(ok) {
-			await deleteDoc(doc(dbService, "posts", reservationId));
-		}
-		navigate('/reservation');
-	};
+	// const onDeleteClick = async () => {
+	// 	const ok = window.confirm("게시물을 삭제해도 괜찮으십니까?");
+	// 	if(ok) {
+	// 		await deleteDoc(doc(dbService, "posts", reservationId));
+	// 	}
+	// 	navigate('/reservation');
+	// };
 
 	useEffect(()=>{
 		getPosts();		
@@ -68,7 +75,7 @@ function GetData(reservationId, userObj) {
 
 						<div className={styles.detail_row}> 
 							<p className={styles.detail_sub}>예약날짜</p>
-							<p className={styles.detail_cont}>{ posts.ReservationDate }</p>
+							<p className={styles.detail_cont}>{ posts.ReservationDate }  ({dayOfWeek}) </p>
 						</div>	
 
 						<div className={styles.detail_row}> 

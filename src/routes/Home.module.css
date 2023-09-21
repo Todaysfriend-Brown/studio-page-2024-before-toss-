@@ -293,9 +293,9 @@
 	display: block;
 }
 
-.m_map_wrapper {
+/* .m_map_wrapper {
 	display: none;
-}
+} */
 
 .main_equip_part {
 	width: 100%;
@@ -711,14 +711,8 @@
 	}
 
 	.map_wrapper {
-		display: none;
-	}
-
-	.m_map_wrapper {
 		display: block;
-		width: 100%;
-		margin: auto;
-		float: left;				
+		padding: 0;
 	}
 
 	.main_equip_part {

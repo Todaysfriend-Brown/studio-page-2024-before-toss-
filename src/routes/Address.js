@@ -1,7 +1,8 @@
-import MobileNaverAPIMap from '../components/MobileNaverMapApi';
+//import MobileNaverAPIMap from '../components/MobileNaverMapApi';
 import NavbarWhite from '../components/structure/NavbarWhite';
 import NaverAPIMap from '../components/NaverMapApi';
 import styles from './Address.module.css';
+import { Suspense } from 'react';
 
 function Address() {
 
@@ -21,12 +22,15 @@ function Address() {
 
 				<div className={styles.map_wrapper}>
 					<a href="https://naver.me/xAtWIxJ9" target="_blank" rel="noopener noreferrer">
-           <NaverAPIMap></NaverAPIMap>
+						<Suspense fallback={<div>Loading...</div>}>
+           					<NaverAPIMap></NaverAPIMap>
+						</Suspense>
 					</a>
-        </div>
-				<div className={styles.m_map_wrapper}>
+        		</div>
+				{/* <div className={styles.m_map_wrapper}>
+
 					 <MobileNaverAPIMap></MobileNaverAPIMap>
-				</div>
+				</div> */}
 
 				<div className={styles.parking_part}>
 					<p>주차 : 건물 옆 경사면 주차장 or 건물 뒤 주차장 (1대) </p>

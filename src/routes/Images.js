@@ -207,5 +207,12 @@ export const images: CustomImage[] = [
     width: 280,
     height: 160,
     caption: "유튜브 와푸밸 - https://youtu.be/xOVaqcjbp6k"  
-  }
+  },
+  {
+    src:"./img/gallery-image-30.jpg",
+    original:"./img/gallery-image-30.jpg",
+    width: 280,
+    height: 160,
+    caption: "팝페라그룹 포엣(POET) -https://www.youtube.com/watch?v=C4gDoRqzQiU"  
+  },
 ];

@@ -145,6 +145,11 @@ function WriteReservation( {userObj} ) {
 							<p className={styles.input_detail}>*비용은 카메라 1대 15,000원 SD카드 1개 5,000원이며, 조명과 삼각대는 무료로 이용가능합니다.</p>
 						</div>
 
+						{/* <div className={styles.input_row}> 
+							<h3 className={styles.input_sub}>예상견적</h3>
+							<h3> 120,000원</h3>
+						</div> */}
+
 						<div className={styles.input_row}> 
 							{/* <input type="text" placeholder='업체명(이름):<br>인원:' onChange = {(e) => onChange(e)} id="post" defaultValue={post}></input> */}
 							<textarea type="text" placeholder='촬용 내용 및 전달 사항을 적어주세요' onChange = {(e) => onChange(e)} id="post" defaultValue={post}></textarea>

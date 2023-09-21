@@ -4,7 +4,6 @@ import './slick.css';
 import './slick-theme.css';
 import NaverAPIMap from '../components/NaverMapApi';
 import { FaChevronRight } from "react-icons/fa";
-import MobileNaverAPIMap from '../components/MobileNaverMapApi';
 import Navbar from '../components/structure/Navbar';
 import { HashLink } from 'react-router-hash-link';
 import clsx from 'clsx';
@@ -173,12 +172,7 @@ function Home() {
             <a href="https://naver.me/xAtWIxJ9" target="_blank" rel="noopener noreferrer">
               <NaverAPIMap></NaverAPIMap>
             </a>
-          </div>
-          <div className={styles.m_map_wrapper}>
-            <a href="https://naver.me/xAtWIxJ9" target="_blank" rel="noopener noreferrer">
-            <MobileNaverAPIMap></MobileNaverAPIMap>
-            </a>
-          </div>
+          </div>         
         </div>
       </div>
 
