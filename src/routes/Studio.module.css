@@ -79,10 +79,23 @@
 	margin: auto;
 }
 
+.studio_map_wrap {
+	width: 100%;
+	margin: auto;
+	margin-top: 100px;
+	margin-bottom: 70px;
+}
+
+.studio_map img {
+	width: 85%;
+	margin: auto;
+	display: block;
+}
+
 .space_name {
 	width: fit-content;
   margin: auto;
-	margin-top: 100px;
+	margin-top: 130px;
 	margin-bottom: 20px;
 	height: 45px;
 }
@@ -238,6 +251,19 @@
 
 	.page_detail_back p {
 		font-size: 3.8vw;
+	}
+
+	.studio_map_wrap {
+		width: 100%;
+		margin: auto;
+		margin-top: 20vw;
+		margin-bottom: 20vw;
+	}
+	
+	.studio_map img {
+		width: 100%;
+		margin: auto;
+		display: block;
 	}
 
 	.space_name {

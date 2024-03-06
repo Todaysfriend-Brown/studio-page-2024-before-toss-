@@ -85,7 +85,7 @@ function Equip() {
                 <h3>02</h3>
               </div>
               <div className={styles.page_detail_back}>
-                <p>무선 마이크 15,000원</p>							
+                <p>카메라용 무선 마이크 15,000원</p>							
               </div>
 							<div className={styles.page_detail_bottom}>
                 <p>ㆍCOMICA BoomX-D (마이크2개, 수신기 1개)</p>								
@@ -94,6 +94,17 @@ function Equip() {
             <div className={styles.page_detail_line}>
               <div className={styles.page_detail_front}>
                 <h3>03</h3>
+              </div>
+              <div className={styles.page_detail_back}>
+                <p>핸드폰용 무선 마이크 10,000원</p>							
+              </div>
+							<div className={styles.page_detail_bottom}>
+                <p>ㆍBOYALINK (마이크2개, 수신기 1개)</p>								
+              </div>
+            </div> 
+            <div className={styles.page_detail_line}>
+              <div className={styles.page_detail_front}>
+                <h3>04</h3>
               </div>
               <div className={styles.page_detail_back}>
                 <p>SD카드 각 5,000원</p>

@@ -44,6 +44,13 @@ function Studio() {
 					</div>
 				</div>
 				<div className={styles.space_detail_wrap}>
+					<div className={styles.studio_map_wrap}>
+						<div className={styles.studio_map}>
+							<img src='img/studio-map.png' alt='studio-map'></img>
+						</div>
+
+					</div>
+
 					<div id='concept1'></div>
 					<div>
 						<div className={styles.space_name}>

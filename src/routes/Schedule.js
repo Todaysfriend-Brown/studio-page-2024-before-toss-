@@ -14,8 +14,7 @@ function Schedule() {
 					<div className={styles.reserve_title}>
 						<h3>SCHEDULE</h3>						
 					</div>
-					<div className={styles.reserve_descript}>
-						<p>아래 네이버 예약을 통해 스케줄 확인 후 예약을 진행해 주세요</p>
+					<div className={styles.reserve_descript}>						
 						<p><span className={styles.orange}>ORG</span> 은 확정된 예약 시간이 표시됩니다</p>
 					</div>
 				</div>

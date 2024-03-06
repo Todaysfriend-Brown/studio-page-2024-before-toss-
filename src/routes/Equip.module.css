@@ -38,6 +38,10 @@
 	border-top: 1px solid #707070;
 }
 
+.pageTitle_part:nth-child(4) {
+	height: 460px;	
+}
+
 .pageTitle_part {	
 	border-top: 0px !important;
 }
@@ -186,6 +190,10 @@ div.Equip_container__lnPeW > div:nth-child(4) {
 	.pageTitle_part {
 		padding: 5vw 0;
 		height: 86vw;
+	}
+
+	.pageTitle_part:nth-child(4) {
+		height: 120vw;	
 	}
 
 	.page_title {

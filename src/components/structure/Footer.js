@@ -10,7 +10,7 @@ function Footer() {
 							<div className={styles.footer_top_part}>
 								<div className={styles.address_part}>
 									<h2>TRYGROUND studio</h2>
-									<p>법인명 (상호) : 트라이그라운드 스튜디오</p>
+									<p>상호명 : 트라이그라운드 렌탈스튜디오</p>
 									<p>사업자등록번호 : 296-48-00525</p>
 									<p>대표자 : 김희인</p>
 								</div>
