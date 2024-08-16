@@ -7,6 +7,13 @@ export interface CustomImage extends Image {
 export const images: CustomImage[] = [
 
   {
+    src:"./img/gallery-image-35.jpg",
+    original:"./img/gallery-image-35.jpg",
+    width: 280,
+    height: 160,
+    caption: "캠퍼스 플러스 4월호"  
+  },  
+  {
     src:"./img/gallery-image-34.jpg",
     original:"./img/gallery-image-34.jpg",
     width: 280,

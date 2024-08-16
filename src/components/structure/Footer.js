@@ -12,6 +12,7 @@ function Footer() {
 									<h2>TRYGROUND studio</h2>
 									<p>상호명 : 트라이그라운드 렌탈스튜디오</p>
 									<p>사업자등록번호 : 296-48-00525</p>
+									<p>통신판매업신고번호 : 2021 - 서울관악 - 0984</p>
 									<p>대표자 : 김희인</p>
 								</div>
 								<div className={styles.contact_part}>

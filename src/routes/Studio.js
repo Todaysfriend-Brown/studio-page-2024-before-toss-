@@ -130,11 +130,11 @@ function Studio() {
 					</div>	
 				</div>
 
-				<div className={styles.membership_part}>
+				{/* <div className={styles.membership_part}>
 					<div className={styles.membership_img}>
 						<img src="img/membership-cost.png" alt='membership-cost'></img>
 					</div>
-				</div>
+				</div> */}
 
 				<div className={styles.reserve_button_part}>
 					<a href="/schedule" className={clsx(styles.hall_reservation_btn, styles.total_total_btn)}>
